@@ -1,27 +1,5 @@
 [
   {
-    "id": "lead-2026-11-20-1cywj0v",
-    "date": "2026-11-20",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "Commure Acquires Elaborate | Thurston Group Partners with Pixel Health",
-    "source": "Healthcare IT Today",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzlkOXRsUXZYRUhwbWVFZklsUEpSX19OMzlFX2tjMTdael8wRFlRU2VyVFFTV2N4dVZLM1BOM0xtdl9kZURoVTg2NHJQWFdzQk91ZDFUenFwblhXM2N2enRtY2pTRHhEamJlcUJNRlh5U3Y4eXI1TTJFOTNOT0pzSEZZMlVMSldzbWtkVUx4M3dFeHhGdFFaLWlHR3NXZkxMUXZCMmwxYkVla3prMFRpcDd4QW4?oc=5",
-    "summary": "Commure Acquires Elaborate | Thurston Group Partners with Pixel Health Healthcare IT Today",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2026-11-18-14njdez",
-    "date": "2026-11-18",
-    "competitorId": "ambience",
-    "competitorName": "Ambience AutoScribe",
-    "title": "AI Tracker: AWS launches new features for agentic AI tool",
-    "source": "Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-    "summary": "AI Tracker: AWS launches new features for agentic AI tool Modern Healthcare",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-11-17-9m9327",
     "date": "2026-11-17",
     "competitorId": "ambience",
@@ -33,21 +11,21 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-11-10-xqwi7j",
-    "date": "2026-11-10",
-    "competitorId": "nuance-dax",
-    "competitorName": "DAX Copilot",
-    "title": "Ohio State Wexner Medical Center and Microsoft Ink 5-Year Partnership to Co-Develop the Smart Hospital of the Future",
-    "source": "HIT Consultant",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbWdaRXlvckhkUEM2ZVM5MzVheXRrM1RCZzFuYW5NNFRyMW4wWW9Ya0c5MGVWTVVLRUhQSVJUWnBjT1hXWXZwUGpBSjIzQW1rcnljeEo4ZTRJWmowMzluTDJfaW1jTFJ5ZWp5bFlyOExLR0VFc2ZqYm5FdWplcFJ4RG52NTFPRWd2d2hJcnlHYmZ4UjJZNlk3TWVqUzF6V1pUWDlDaHNYRXotYkV4a1pqbThHd25WaUxJdUE?oc=5",
-    "summary": "Ohio State Wexner Medical Center and Microsoft Ink 5-Year Partnership to Co-Develop the Smart Hospital of the Future HIT Consultant",
+    "id": "lead-2026-10-28-16nfbjt",
+    "date": "2026-10-28",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Inside the HCA and Augmedix Partnership with Augmedix Founder Ian Shakil",
+    "source": "Hospitalogy",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOS1poSkdDWmdwNXBjelItZ05melVZVXI3TXVOb1ltWUo0eGIxN09tZG5Bb1NUR1ppYW5XS0tlMG11aldpTEpuTUhaRUFNNklPLW1YY1FyZm9uNHMtWTZqclBHODY1MFFqXzVMWUljaGlsM2QwajJ4S1V5REREWi1Sektzbw?oc=5",
+    "summary": "Inside the HCA and Augmedix Partnership with Augmedix Founder Ian Shakil Hospitalogy",
     "status": "unverified"
   },
   {
     "id": "lead-2026-10-27-1l8vdvp",
     "date": "2026-10-27",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
     "title": "Everything healthcare M&A, finance, digital health, and partnerships so far in 2023",
     "source": "Hospitalogy",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY1F4d0JCZk04MmFETDhKS1BrUXdhU3J2WmJtNlo1VEpxZTdVU1FfMnZOSE9fYkFoLU8tMWsxanBfOWFHVkM0akdEaEROQ3g5a2VtVjlnLWlLc29HVktKRlVTVjdCSUJ2ZG9hcnBjVXc4QzFid2xrS3loaGgwdkh3X0xUNVZhMkt3UjB3V054eXdNYkZndnJjR0k1aDdoa2k4cHdFblJJaXhzR0l3cTIw?oc=5",
@@ -143,6 +121,17 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2026-04-01-keozrm",
+    "date": "2026-04-01",
+    "competitorId": "ambience",
+    "competitorName": "Ambience AutoScribe",
+    "title": "Ambience Healthcare Launches Chart Chat for Nursing, the First EHR-Integrated Conversational AI Tool for Inpatient Nursing",
+    "source": "Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRkJUN3JJMXczX3h4elc0NmxYbGVkY0ExNFZoMG02ZEMyclBpUE15RGV6SVVhbVRQWC1ray04NXJBSDFuSnZ4aHJpcEIxUUFyQXJpV09nXy1VYVRXOXVkNW9haDFMX1BGYjE0Z01JNWNnUEFHZkJOQ0tsbjJSSHFlMjhGZU4wdXl2Z0VJV3BHTkxCQjJITE1OR3FoMzFfSjNNWkI0d2g4UGFna3VIMXZlckczZmRxZUlWa1haZ0lEdTFKeG5yaHJ0UTI4ejI3ZkZLRWs2SEw5cWdoS2UyTEo5NGZzUm1CTjRaUG9Xekc5RlJ3UUpiTlVBa3ZKbHVmRjVidW16WE1yUEdvdw?oc=5",
+    "summary": "Ambience Healthcare Launches Chart Chat for Nursing, the First EHR-Integrated Conversational AI Tool for Inpatient Nursing Business Wire",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2026-02-05-1awsm6s",
     "date": "2026-02-05",
     "competitorId": "nabla",
@@ -220,28 +209,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-10-19-11eiyp0",
-    "date": "2025-10-19",
-    "competitorId": "nuance-dax",
-    "competitorName": "DAX Copilot",
-    "title": "Microsoft debuts Dragon Copilot AI clinical assistant for nurses, expands access to 3rd-party apps, agents",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0Uzb0c4UzFLU2xjOUlVT1F0cDZKRXo5Um5wVDRaZlZxSm1OY09FWmJ6RjFKZUVWSFNuZVgwMGx5ckNWUEtrbjZYZVRySHVRVzQwTmxRMUZMM1JFNEZQTU9qMUx5RlA1NjBRV3AybUdiM3V5cFk3UFpYRDh4S2hwRGxaa0VwUG9VVGtyWEJLQkpDZVNmQWFYOC1wWWdEUzM0TVcyRUtscWFRMVAyMFJ6aE03YWsxaV9pVnF4cU9xVGRjbGhPQXBIak8wNGQ?oc=5",
-    "summary": "Microsoft debuts Dragon Copilot AI clinical assistant for nurses, expands access to 3rd-party apps, agents Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-10-16-13wxhas",
-    "date": "2025-10-16",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Microsoft to roll out generative AI tools for nurses",
-    "source": "Modern Healthcare News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1FFdkFxNTlwcHFHUTQya0tjOW9BZ3VnQS1iZ241ZXFORGJRb05VenQ3WVNDZzVlbll1bE5xSVJBbWlnenp0c1Z5M3JBUWlmS08xdGxOX1RWN3F1b09tWEZER2lxekM0TlppcDNYQXRucUd0MjFEckx1QktTV1VpX3g5Nl84VFY2UXdGRGZDV2hNR3lWSUpEY0NR?oc=5",
-    "summary": "Microsoft to roll out generative AI tools for nurses Modern Healthcare News",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-10-13-1y0b7p6",
     "date": "2025-10-13",
     "competitorId": "epic-native",
@@ -264,17 +231,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-09-08-82yk2l",
-    "date": "2025-09-08",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "WellSpan Health, General Catalyst expand partnership to test out and scale AI technologies",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXpzRWtFU1Y2N3ZRa21uVnZsUUtaRU9Od1VEMkN4Vld1STItaVZBMkN5bjItRjNac25JTk5YcFlrT3NZdlowVHR1YkNMT2p3QWRnQlJmMGVpZDBZT2NiQkRyNUNmekFzNzNhRTNNUWhXenZMSlE1SWVWM0UtUURNcTVXLTc2dXV6LThPem1GbWlJdXdPN24wXzlIckdfVERWWHNuUWNmSGZGUzBOQWItMUJkaHRuWUE?oc=5",
-    "summary": "WellSpan Health, General Catalyst expand partnership to test out and scale AI technologies Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-09-03-172bkcc",
     "date": "2025-09-03",
     "competitorId": "epic-native",
@@ -286,14 +242,14 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-09-03-s5es5f",
-    "date": "2025-09-03",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Onvida Health and Ambience Healthcare Launch Ambient AI Integration with Epic",
-    "source": "HIT Consultant",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkZmOV9tRzJCVFJkLXItRWxweXpQZkVFbTJad1U2eW5oS2ctV2dUbWZGM3p6V3Q2bl95c2lfVGhmbHhuMV90MC1GOEFBX2xIRWZtaG94bmgzdk5jQUF6UWZxS2lHblpOQUV1Mjg4cnBZdWlrcTZSVG4zWGRFSDJNaTg2UW9BOG00MWUzTzdGQU9sZWJoaGRjcHVXZTVpQQ?oc=5",
-    "summary": "Onvida Health and Ambience Healthcare Launch Ambient AI Integration with Epic HIT Consultant",
+    "id": "lead-2025-07-10-1oegvmd",
+    "date": "2025-07-10",
+    "competitorId": "nabla",
+    "competitorName": "Nabla Copilot",
+    "title": "Nabla and Navina Partner to Transform Clinical Workflows with Integrated AI",
+    "source": "HLTH",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjJPOGhuLUo2VTBOU0psZ3FQYUQyaXF5UTN4YmhyOU8zMjRpVmQzcjYxRWtwNjVBeGEweDZVc0czeDA3OVVHc19STUZjdXhwVkRJTHZLWU1IdmFwMTlJVEZHcWdPVlpwWFFTRDR0YjZCOW01QzhWWExnLV9hU1I0MlNodjAwLU5QVWtSeGJ6cXhpd0w2Wm1zRUdka2xuZXd6eURIaG1GZFl4VkNuTzNSc3VkcTF1WW1y?oc=5",
+    "summary": "Nabla and Navina Partner to Transform Clinical Workflows with Integrated AI HLTH",
     "status": "unverified"
   },
   {
@@ -316,17 +272,6 @@
     "source": "PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUXFCUlJoSTl5ZlUtbVlTSlhiWmpXYWV3UnhTTURkVkpEbWUydEFrQUtaWU9uVjJSeHpnVXBtU1dhSk9lUXVmVGNwM1lITE1NV1h2ZlprLVZTMUVIOXQwWXZrZkVBR3Y3RTZpYVZxb0tUb3RNSEwtV29KNlVEV2Y4RHpwSG5ScDY0WXIycVhLQ0d3VV9hSmQ3eEEyVTdFX2tDUUJkRDFJQV9iTkxpOTFYNTZkTWI2Yjl4UDJoVUZ4OF9hSmg3ZTJHb2NHT1BaMV9tbXUteG9zc01keUUwNUIwbTZMOWRkbU5zdFFJNFJPSTY0dlFFQW9DLWx4ZUhGT3ViSE9qYzc2ZjBPVWNz?oc=5",
     "summary": "Nabla and Navina Announce Strategic Partnership to Supercharge Clinician Workflows with Clinical Intelligence and Ambient AI PR Newswire",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-07-01-vtg5fi",
-    "date": "2025-07-01",
-    "competitorId": "suki",
-    "competitorName": "Suki Assistant",
-    "title": "Suki expands integration with Meditech's EHR platform",
-    "source": "MobiHealthNews",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObV9NSVFqeWM1cDdEVy0yM0lSQVFGcU12OHM2RHlSN3lScUVMWVphWmRMY0hRd1pDUDlzbHg0TEZCTFQ4VE9oVDVPcE01MUZORjM1Yk9XYklzcWwxQldiTnlzZEYzSzJ6SWZUQlBrbWl5MDR3NVN3bEUtOF9zUzJWelRwY1JxcmpLZExn?oc=5",
-    "summary": "Suki expands integration with Meditech's EHR platform MobiHealthNews",
     "status": "unverified"
   },
   {
@@ -431,8 +376,8 @@
   {
     "id": "lead-2025-03-05-1onpwy1",
     "date": "2025-03-05",
-    "competitorId": "suki",
-    "competitorName": "Suki Assistant",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
     "title": "HIMSS25 roundup: Zoom launches healthcare AI betas; Teladoc enhances Prism with AI",
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcEd3X1c3dmdJbG5SazFTVUdPUThhcHJUc3l1ZnFpMXBDNWxCT2JJVU1od2VjMzlQUnpGaHEwNGtqYk05UExrRVdxODhWVDdMOVE1SmVRdnBZUENZcklFZW9yZTZYeTBmOF8xd0hMdHo3LXkzNUNWMHVyUU1YeTFSOVJBZmZLRGlVM0ptaHRjZVlTSnh5Rkc0bHRBWTZOZHZqQkxLektleUhHNW8?oc=5",
@@ -473,25 +418,14 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-02-04-12j5wiz",
-    "date": "2025-02-04",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing",
-    "source": "MobiHealthNews",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkdKRktlSzJoa0NyMFVPZ3FyOGhlY3JUV0pUM0JNdzFtWFE5V3h2NmE2Wm1mdV9oQlJNaGVvcTU0cWNoMGYtTGRzXzMyczBCT0k2TXhLdFJCYnBPN0FpWW1WMGx1M3p2SUx5eWFoT1UyOXBPdUFQXzlIcS1ESXhfNFprRmllUHpIOUI1dldOWFE2MDJJYlhlZ2djS3lYdlMzZ3dCeXI1aGJFUQ?oc=5",
-    "summary": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing MobiHealthNews",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-01-30-17byi8x",
-    "date": "2025-01-30",
-    "competitorId": "suki",
-    "competitorName": "Suki Assistant",
-    "title": "Zoom takes Suki partnership to next level",
-    "source": "Healthcare IT News",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG1HX1N2TWlQX01LeUlJQmdKcUE3ekFuM3JXV3UxRURVQzhEQ0h3UmtPTXJURmxvUG1zcXppZFhDV1psNWF3RlY4X3l0eDBDdlYwa24ydmt5VVBycnFHblh5XzhDb1lZMEpKeklScHlsOUdfOURjWTB5UTFqa1RSSUNn?oc=5",
-    "summary": "Zoom takes Suki partnership to next level Healthcare IT News",
+    "id": "lead-2025-02-13-sny6i0",
+    "date": "2025-02-13",
+    "competitorId": "nabla",
+    "competitorName": "Nabla Copilot",
+    "title": "Nabla Expands AI Offering with Dictation to Further Streamline Clinical Workflows",
+    "source": "PR Newswire",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFF2bXhqRUROSENwVGd0OW9BdFdfa3VFazNocHJPbllfaV95Vm9OcnpRVm41Uk82cXpYYXZOcGFJSngzX1ZWS3dpVG15d2JjbkpYOGtrU3lfVGU1ODhOYnVoaGZBTERpQ0VHUzRMeEJsSVEwY09NTG9WOEo0cm1UcnhhUk5pUjIyYXlHWkltdmFycE5mci1FSWpWNlUwbUlnTUhmRU5iZGR4ZzR6VVN6MFBVd2o0Si1nMlJxanNyR3BtS1BnVEhpSF9ibHBtel9qajZV?oc=5",
+    "summary": "Nabla Expands AI Offering with Dictation to Further Streamline Clinical Workflows PR Newswire",
     "status": "unverified"
   },
   {
@@ -506,36 +440,14 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-01-13-153mbhf",
-    "date": "2025-01-13",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "AWS and General Catalyst partner to speed up development of health-care AI tools",
-    "source": "CNBC",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWVlJSGYxby1maHM5SjM3TVBmdE1zOVhpUGQ3aVJYZnB1WHo0RURHZUZWLWNPVXlTN1h5cXVDTWhucjhGVmE5Vk1Ba29FVlFjVFE4UzJBUXBYUEU4ZXgzRGRZa3lvUGo1dVBYUWpoQ3VKZkxRTHJEdTBJSVpaVVUxZGtlYjJpZ1p6X3lIdWRZb3FhdFJNWjJYaGNZaWNMSmxFSG5TQzZ4UGLSAa4BQVVfeXFMUEp5czM2TzJLR3FDekQ2OVRoLUgtU2xiRWxTYkdieE8xamZiSHo5YTQ3UDZaX3N1cUwzVmNwOWpBdzFwMGF6NWY3aTZSaGRoeXNkQ0hZM1I1SmhicDRzejFZNjZCUnh2ZnZzWGxWYVNoTXdRZVRnTnFYWEVsSUNaTUh6WnRXMFF5V2hiNmcxMms3RE92YkNxQ0djbldLRWVlQ2hpdlFCdGJHRzVfOF9n?oc=5",
-    "summary": "AWS and General Catalyst partner to speed up development of health-care AI tools CNBC",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-01-13-1o13xzi",
-    "date": "2025-01-13",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "General Catalyst teams up with AWS to co-develop, deploy AI-driven solutions",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0NqNE1FbXVuQnVSQ3dvckEwTDladVBGMjJyQjQwaUdtUXRFVVVpOHNfLV9YSjJXQ2RiZUhZNF92RGlvM3NZTVZZUkowaU5iWG5CREtBWGJWREZSblJ5SnIyVnR4WEJTOGRMQTFhN2tPQUxHb3liUHUzMGxnZGdGWEhCZjZZWFVyeklaRmxJSlNEZFhjRFNDelZlS2xwZFh4eHFzNXdFMFNaNVotX2c?oc=5",
-    "summary": "General Catalyst teams up with AWS to co-develop, deploy AI-driven solutions Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-01-13-1atux1j",
-    "date": "2025-01-13",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "General Catalyst, Amazon Web Services form partnership",
-    "source": "Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
-    "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
+    "id": "lead-2025-01-24-1x3xcrd",
+    "date": "2025-01-24",
+    "competitorId": "deepscribe",
+    "competitorName": "DeepScribe",
+    "title": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI",
+    "source": "MobiHealthNews",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlZlRFl0Q1BZNi1YX1VjMzEyNjVvRkZ1Wlp6UTB1T2FzQlNPRkItM3NzNk5zZThaUkp0RXBlNVFCTXAxMTl3Tk5FSVJXUTliWGlBOWRheXlGTlg4WktObFNNWmtKN3FWNHltbk1vNWRqNm54MGhqY0RzejRmOHJlZnN3Z2lHT2FNREExN25Xb1d2eFcyWG1uZkJXVURUN0V3?oc=5",
+    "summary": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI MobiHealthNews",
     "status": "unverified"
   },
   {
@@ -547,6 +459,94 @@
     "source": "Healthcare Finance News",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnNlaTN0UkxELWhtNGJkRHRmb1pPSTg5LWNnaFA0S3FRci14ZUhrcExyU3RBZDBMTV9tVEZLUVdDd1owY1NCcW9VV1Y1RHZkcWVXX1MxeklJcDh3clVWYlJxcEd4bEREdUg0MHVjVUNoXzZLbEEzZWtwUUFFbmhubXRyQWhYZ2VWZmk2ZU9KblB5Qm9seU5oVWVGZTgtZjR4a3c?oc=5",
     "summary": "Duke Health and Abridge partner on AI for clinical documentation Healthcare Finance News",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-12-18-plvz2e",
+    "date": "2024-12-18",
+    "competitorId": "suki",
+    "competitorName": "Suki Assistant",
+    "title": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm42WHRpUFpDeFNRTUkzcW1GRDBTUm94VGdCdlR1bFZveXBHdUJtZ21rcXdUcGJ1bTg0RTJUTzBrWnFvSVdBMTZRbkY2X1BmdFpLMS16QkdJcjF1VmY4aDM3YkwxOVE2alNQUXI2d2x0Qi0td1ZESGw5UE55dFVKbEU3Wmlkck1nbFRxRk9oTkNSSVR4YldVNWFZcnktaEnSAaQBQVVfeXFMT2hlS2tJMzlyRTZ1aGgwdDMxMVlkX20zUVZoaV95d28tcndIM1B3eHFLZFlYdXUtQ182cFp1XzhUcUpFVG9JWTdzYWx2a08tOXZPZVRGckJreHZJUjh2U3JFbGhUQy04Rm5kZlo4SnI1bDZqNWNKb2dNck5FTDc0NlpGVkpkZHRpVXZMN3luWmU3b1NQbEh2aFJ0ZmF6UUZpY01xRVM?oc=5",
+    "summary": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians CNBC",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-11-22-sn43az",
+    "date": "2024-11-22",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Tenet to deploy Commure’s AI scribe at physician network",
+    "source": "Healthcare Dive",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTl9oZVA4QzFCbUFPcnh4dWxpY2syU0lQYlVoSHFrcUhtWmFzRWc4VHJ4QjZVOThqaGtCQmNPZVpfZ1dwQTNvdjIzWFNJN0RSbXJ1WDFWYVpwUzRSNld1MzFWd1Y3T3JrYTlSNWtfV0lsclRXb0NnNTN1YzExWWZ4OHN2Y2J6SzJhOHlFSVpCcEJibUFmcW5SUg?oc=5",
+    "summary": "Tenet to deploy Commure’s AI scribe at physician network Healthcare Dive",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-11-21-eioqo8",
+    "date": "2024-11-21",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Commure rolls out AI scribe for Tenet Healthcare after yearlong customized build",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM0h5Y0V4MTFnZkJUU0RoNmptSEtmLWgyRFo3TTVXdVQ3VmRSa2FJUDdYWG9DQlNYOFlnSXZicmszZVJUUDBaQm1kVlpVR3RhQ0t4cmMxSVdtc05mZllKMllXSVZaekJjRy01aTM5Vzc4dWtoNGdQbkxET1R1a0d0N3hraE5zTm41RENHdC12UkNSNGppUHlRV3lndE5IMmVBU2xybm83U3Q4OURDcEVNWkh5amtZWkZVQ0JHNHlzU3lzX2l4TkF3?oc=5",
+    "summary": "Commure rolls out AI scribe for Tenet Healthcare after yearlong customized build Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-11-19-1050jl1",
+    "date": "2024-11-19",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Tenet Health And Commure Announce Landmark Partnership To Deploy Ambient AI Platform",
+    "source": "Forbes",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUsxTHZaZEpoZGVFYnpZUFhOdjdDUk42Zl96d3BIcWdXQ0hmVm5rczR0WC1pOUw0NFpaN2VHVXJ2cUxjRGN4a2RyV2ExZGVFeUNaNWdEenh0bGYtNnhzX3gzck5xVm40WmhLQ19EaEZ3UmVIdVJLV0s0MWc5dEZkcktqek1pZlFFc20zb0lsV21EdG9CZVJiQWVNUTRNWXVmc1Znc2pJQnJZQ3J0YXNNUVJ1U1BfdU51cTlWYk5SckJpTDlXN0E5TkRVR3dPaU5CWDFTMVFjOA?oc=5",
+    "summary": "Tenet Health And Commure Announce Landmark Partnership To Deploy Ambient AI Platform Forbes",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-11-19-5h7cws",
+    "date": "2024-11-19",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Tenet to deploy AI platform across its physician network",
+    "source": "Healthcare Finance News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaWhnNnExUGMwcFJJcWFsdkU1Q2VJVWlGZHpQWml4Tk9tdUNEaEJrVWY4QzNWSlhBYWZBZ3I2N3dGRVl1QkpvOURuN3YzSHlZSFR2VlJ4ME1rZDc0RmJpSDUwZTRWdGRENTRNNXpOaHhMWWQtZ2hYV0ZRRjJqNUNtYmpCSkVMMlFQNXNhN29VRVhpNkJDaDV5Zm00N0k?oc=5",
+    "summary": "Tenet to deploy AI platform across its physician network Healthcare Finance News",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-10-22-hcuwmu",
+    "date": "2024-10-22",
+    "competitorId": "suki",
+    "competitorName": "Suki Assistant",
+    "title": "HLTH24: Suki balloons AI assistant footprint through new strategic partnership with Zoom Healthcare",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaDNXamdnY0ZKdURDeUIyN1FnMm5pUEl2ZGRYQXgxdnhRUFQyRnRvWEpHRTQ0ZlhsU0VndC1uc1Nnb2V4eHJybloyd25Cb2VwVVVfUno0dlhLVFp2ZnBJUlRicU0xNG00S0VzSHlvZnZlLWdaRVpzV0RqNVN5ZjRMOEQzOUZybTdsWHdDMzdEb3RnU1ZQXzA0ZzU0RmtuMGVuUjB5WGtWRlJaeU4wdmN0OV8xR0tMcDdOR2s3SkdhVQ?oc=5",
+    "summary": "HLTH24: Suki balloons AI assistant footprint through new strategic partnership with Zoom Healthcare Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-10-16-1kwv9lb",
+    "date": "2024-10-16",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Microsoft rolls out new healthcare AI tools in partnership with Epic, Paige.ai, major health systems",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdldES3R5aUEtWUd0V1pXWEhpNG5JWmJ5ZGZIN1E1UTVpTWdHSjU3MlBkUTlOdGZ2WGhfWFVoV0JVQzFOdE9GTUtTSmhUOFp2bUhOTFhlOVB2LUZZRUJyV0JQNkc3SkRIT1g5UVd3RnRaSHFfRTJyajhCekxpN3VrU3kzWFFlQ2xtdDNXMFVqSGJGUDdxTFUybTM5SG1VZDF5UVBvSVVmc3p2WUFZRlpUWWxjMFg4b1h1Z0dndXRhT082OW5nM0tONFpKcw?oc=5",
+    "summary": "Microsoft rolls out new healthcare AI tools in partnership with Epic, Paige.ai, major health systems Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-10-11-16pjhd",
+    "date": "2024-10-11",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Abridge, Wolters Kluwer Health ink partnership to integrate UpToDate with AI medical scribe",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU0ltN2YzQVFuVTRJTG9TdmtpOW9BLTduR1BMZXVReE13LU8tb2RsblZKazhxeG1ueXd0aVEwMjZJOHByZV9PeTZrcmVYczRtZDhBUUdlMjJEQTltNVBnSDZhQWFaRnZZTUxTMUdkUkR1NmlCWWxjWkdHVXA5WnA5MTlBVE16Q1ltck51VHl6NDN5OUFJTEI4STB2Nm9FdllYSFhBdkpYTEd2UXBub0VTMGxTY0U1NGJuc0RkMHpjbHFZUFRqTjVZUEQ3MGE?oc=5",
+    "summary": "Abridge, Wolters Kluwer Health ink partnership to integrate UpToDate with AI medical scribe Fierce Healthcare",
     "status": "unverified"
   }
 ]
