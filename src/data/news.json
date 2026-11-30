@@ -46,6 +46,18 @@
     ]
   },
   {
+    "id": "n-2026-11-10-12etowm",
+    "date": "2026-11-10",
+    "title": "DeepScribe Competitors & Clinical Alternatives",
+    "source": "CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CZlRidjdmZld0ZjdlNHhkZUxwQzJwZFFaUTlSc2JsdUZoR0lwc1hNTkNFSVdOODRiTDdua1E4cVlPQklMTHdKVkNfM3V0X3FXdHNRY3dYNEZLY29T?oc=5",
+    "summary": "DeepScribe Competitors & Clinical Alternatives CASRAI",
+    "tags": [
+      "competitor:deepscribe",
+      "ambient-ai"
+    ]
+  },
+  {
     "id": "n-2026-11-10-10fj97l",
     "date": "2026-11-10",
     "title": "Physician Burnout & the EHR: 7 Core Audit-Log Metrics (WOW8, TPT8, TIB8), Epic Signal & Ambient AI Mitigation",
@@ -273,6 +285,17 @@
     ]
   },
   {
+    "id": "n-2026-04-01-ey30ec",
+    "date": "2026-04-01",
+    "title": "Large AI scribe study finds modest time savings, inconsistent use | STAT",
+    "source": "STAT",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHZBeWVaQ29NWXItNC1zVVRCN2YxdWdFd0NWeGVTRUhsZXZZdFBUVEkxMGtBdEhxRmUtdThueEE1YjN0S0FMZVNPYTBNMk5jTkU4Q2VOZHpVSjMzT19NNWpBdXhCcERzZ1RhYVZtYTdsMFpoZTU4MGtNMG40Snp5aVoxOVd0dkJEa2tSaWQzQlVqVzRRenpOSUxnWVNoMjQ?oc=5",
+    "summary": "Large AI scribe study finds modest time savings, inconsistent use | STAT STAT",
+    "tags": [
+      "ambient-ai"
+    ]
+  },
+  {
     "id": "n-2026-04-01-5n5t7y",
     "date": "2026-04-01",
     "title": "Do AI Scribes Actually Save Doctors Time?",
@@ -312,28 +335,6 @@
     "source": "Nature",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vZVU5Q3RTY0pwWkx6RnBEajNuZk5CbVZEWjA5M2JETlFmZ1lvdU1Ca3gtM01KbmFNREJLRnR0R3FiTHJzOTRtZmNNNXRDMi1YNEdFT05mWDZBblBUZUw4?oc=5",
     "summary": "Ambient scribe in general practice: a multi-perspective before-after longitudinal mixed-methods study Nature",
-    "tags": [
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-02-04-1wrp9o",
-    "date": "2026-02-04",
-    "title": "Multiple Canadian Healthcare Organizations Select Oracle Health Clinical AI Agent to Help Physicians Spend More Time on Patient Care",
-    "source": "Oracle",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3hJdFV3RUZic3FVc2c4ZW45WXZHamI0eVRtOTVaQUdyU005ME1aTVlBeXdrR3BJZnpJT1VNRWdNSWdoNHBrelJBby1sdm5xcGN6Nmt5eGF1N3VqaUNoMXc1UWlTVjQzYXh6VG9iamxwbXhiUVp5X3ZmQllVTXhMUTJwRnVTTXpBei01NFNXRTFuRkdsQXJiZUI5RmNfN0RsZXM0NWRkcnMyNlJCSGRXMEFqa21kOVE?oc=5",
-    "summary": "Multiple Canadian Healthcare Organizations Select Oracle Health Clinical AI Agent to Help Physicians Spend More Time on Patient Care Oracle",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
-    "id": "n-2026-01-27-1trv4cx",
-    "date": "2026-01-27",
-    "title": "Ambient AI Tool Adoption in US Hospitals and Associated Factors",
-    "source": "The American Journal of Managed Care",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNy1uNUhrT09ZcnIxRVNTaEZzMnRSclBjSnRrX0xmSm96Zm9fNzhsMy1OcVpZNkJ3NkVkQW54eUZQTVNKamxndTZ5X2JNb0RocmxuODJ5LXZQczBidmFXcWkzbWtPOGxIX2RTeTZiZDZUTTN0RGpYSEg2X2tjOWVsWHJiaXRkOHp6azNWSVdQMUtKYmM?oc=5",
-    "summary": "Ambient AI Tool Adoption in US Hospitals and Associated Factors The American Journal of Managed Care",
     "tags": [
       "ambient-ai"
     ]
