@@ -12,17 +12,6 @@
     ]
   },
   {
-    "id": "n-2026-12-03-ce23ll",
-    "date": "2026-12-03",
-    "title": "AI Tracker: Study finds AI can flag critical patient messages",
-    "source": "Modern Healthcare News",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-    "summary": "AI Tracker: Study finds AI can flag critical patient messages Modern Healthcare News",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
     "id": "n-2026-12-02-1k9j3lo",
     "date": "2026-12-02",
     "title": "How ambient AI is transforming documentation in MDT meetings",
@@ -31,6 +20,17 @@
     "summary": "How ambient AI is transforming documentation in MDT meetings Health Tech World",
     "tags": [
       "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-12-02-ce23ll",
+    "date": "2026-12-02",
+    "title": "AI Tracker: Study finds AI can flag critical patient messages",
+    "source": "Modern Healthcare News",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
+    "summary": "AI Tracker: Study finds AI can flag critical patient messages Modern Healthcare News",
+    "tags": [
+      "industry"
     ]
   },
   {
@@ -81,17 +81,6 @@
       "competitor:nuance-dax",
       "competitor:epic-native",
       "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-10-06-r7cclj",
-    "date": "2026-10-06",
-    "title": "Nabla - AI for Clinical Workflows",
-    "source": "yespress.io",
-    "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE43OF9WaEhMUThMbFdSQ2lDc3ZiY2U3akN1bHhqUjhSQ2RLb190RHlxTkpJa21CT3RxbTRGd3BB?oc=5",
-    "summary": "Nabla - AI for Clinical Workflows yespress.io",
-    "tags": [
-      "competitor:nabla"
     ]
   },
   {
@@ -162,17 +151,6 @@
     ]
   },
   {
-    "id": "n-2026-07-29-1wkmohq",
-    "date": "2026-07-29",
-    "title": "Ambient Scribe reimagines the VA clinic experience",
-    "source": "VA News (.gov)",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUHpBejZxRUJWNHZtOWlaLVBGclY1eGF0cmU3ajJlbDU5UWM2cDZMM1ZxQ0Z0WFQ2V0JyWWVGOE56Q25EOUUtcDQxdUs4V2FpSklCR3BOUFlLZ2ZFajlrdmVSdnpnWWY3YXhaZ2cxbC1uTm9xTm1qaWU3eHRRTGFoRw?oc=5",
-    "summary": "Ambient Scribe reimagines the VA clinic experience VA News (.gov)",
-    "tags": [
-      "ambient-ai"
-    ]
-  },
-  {
     "id": "n-2026-07-11-17co419",
     "date": "2026-07-11",
     "title": "Sully .ai",
@@ -203,6 +181,17 @@
     "summary": "AI Clinical Documentation Market Size, Share & Growth Report 2035 SNS Insider",
     "tags": [
       "industry"
+    ]
+  },
+  {
+    "id": "n-2026-06-03-1xcahtu",
+    "date": "2026-06-03",
+    "title": "Beyond the screen: How ambient AI is changing the exam room",
+    "source": "Healthcare IT News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSFNfcjlrMlVyMzlKRWpWd3ZsNlA3YUxZck1RTDlsVVFvdlVrdEpRUDV0ejVKamNjUUhjdWJaVy1XT2lMQ05JcHFKd3JRX0ZDNlRGZEhBblpDZ0wtYnk2RktNUWdqTnpaNWNHWlIwdzN6UklKdElRY1o5Tk1MTlF0bFBZVXVSRTlJaENTa1RR?oc=5",
+    "summary": "Beyond the screen: How ambient AI is changing the exam room Healthcare IT News",
+    "tags": [
+      "ambient-ai"
     ]
   },
   {
@@ -337,6 +326,17 @@
     "summary": "Barriers and opportunities of scaling ambient AI scribes for clinical documentation across diverse healthcare settings Nature",
     "tags": [
       "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-03-05-12ct2f4",
+    "date": "2026-03-05",
+    "title": "Amazon makes a new bet on healthcare AI, rivaling Microsoft in the doctor’s office",
+    "source": "GeekWire",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb1ViUlJfRThqdFdPQlZTQ29aTG53XzBnV2Y1MEV3dVo4YlFCQWhid25WYnhVeXdTbHdiMS1JdDFGQUxfU1poM1VxbDVmX3FEb3c3NTZjZFVVYkg0eDVkRW5aNVkzSWIzZ3FCVTVGWXFMcXFPYWhNMXBDSG1BUm9uRzlEOFlDY0tBN0lzRDJhbmQ3czFhV0hSM1BTLTJfTXhhSDBQdnFIVWI1YXQyWHNXRF9B?oc=5",
+    "summary": "Amazon makes a new bet on healthcare AI, rivaling Microsoft in the doctor’s office GeekWire",
+    "tags": [
+      "industry"
     ]
   }
 ]
