@@ -165,17 +165,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-02-05-1eep63r",
-    "date": "2026-02-05",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Epic rolls out AI charting tool as scribe market heats up",
-    "source": "Healthcare Dive",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDNsVElCZGdVdHpmUXoxczRxMWNqdDdURWdqSzlCVzB4Z2pMU1BhbVlVTGNnV3JOcWJsZjJOZGY0MURtbW5DTGxTTHZGOGZFZy0wdDVYWjBUdTZtX2laQnhrN0ZnbjhMa0JYbkNNWnlUeHV6MUpIaUFrcmFacU1DQ3FYMVF0REowaXZUcmlsZVhMSmRZZFVVaHcteklSQ1J6T2ZiTEJKSjdpdw?oc=5",
-    "summary": "Epic rolls out AI charting tool as scribe market heats up Healthcare Dive",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-02-05-1yps1mx",
     "date": "2026-02-05",
     "competitorId": "epic-native",
@@ -184,6 +173,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2VBVVFySnhJX2FUUHBET0swTEtZaGtBaGxHUlh5TGY3WmtLcEZPc1plS3ZTZGgtWG1hZUV3eGhhN01UOTcxZ3RrSmFqbVJQemN1RmhaMUxCajFnQ2ZHS2UtVkdsTktud2tndC1uVXNYWDgtTmhPcENRWUlqZTNXdmpxSVpVaU5ValFkQkpGM2JpaEpzLUw0UFU4NzBmeFlPdUdvZ2pjZjA5c3BCV2JTYkZBUW5Ndm9ka204OEg2YnFpQQ?oc=5",
     "summary": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2026-02-05-1eep63r",
+    "date": "2026-02-05",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic rolls out AI charting tool as scribe market heats up",
+    "source": "Healthcare Dive",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDNsVElCZGdVdHpmUXoxczRxMWNqdDdURWdqSzlCVzB4Z2pMU1BhbVlVTGNnV3JOcWJsZjJOZGY0MURtbW5DTGxTTHZGOGZFZy0wdDVYWjBUdTZtX2laQnhrN0ZnbjhMa0JYbkNNWnlUeHV6MUpIaUFrcmFacU1DQ3FYMVF0REowaXZUcmlsZVhMSmRZZFVVaHcteklSQ1J6T2ZiTEJKSjdpdw?oc=5",
+    "summary": "Epic rolls out AI charting tool as scribe market heats up Healthcare Dive",
     "status": "unverified"
   },
   {
@@ -495,17 +495,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-02-27-9a4v08",
-    "date": "2025-02-27",
-    "competitorId": "suki",
-    "competitorName": "Suki Assistant",
-    "title": "Athenahealth rolls out Abridge AI scribe to community practices, hospitals",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWllHUERsUXBvMkk0Qlk1NU5FWE5WaFdFZFF4blJYcks1T3hIV1lDY2cxbDZhQ3F0WXVEdm1BWkhYM3Z1Q0RKbFpKVHFGOF92WnFrdnBYOVRNUG5QemlZTzcwT3VNUGNMbllzWTFqcDY4NVBBNUx6R1cySDJXa0VVUm05dFdpQV9qMTNrOWtIVzdLOV83M2paT2JWQkVOWGR3OHMtSUY3RQ?oc=5",
-    "summary": "Athenahealth rolls out Abridge AI scribe to community practices, hospitals Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-02-19-18tk9lu",
     "date": "2025-02-19",
     "competitorId": "ambience",
@@ -547,6 +536,17 @@
     "source": "Healthcare IT News",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG1HX1N2TWlQX01LeUlJQmdKcUE3ekFuM3JXV3UxRURVQzhEQ0h3UmtPTXJURmxvUG1zcXppZFhDV1psNWF3RlY4X3l0eDBDdlYwa24ydmt5VVBycnFHblh5XzhDb1lZMEpKeklScHlsOUdfOURjWTB5UTFqa1RSSUNn?oc=5",
     "summary": "Zoom takes Suki partnership to next level Healthcare IT News",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-29-15opbnw",
+    "date": "2025-01-29",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Abridge launches generative AI tool for emergency medicine with Emory, Johns Hopkins as early adopters",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObS1HbFE4SWw5S2hTVUx3eW1mWW5xVjV2TXNGQzJyYVQxMEtuWm9QRjd5bkdmM0dzUC02My1ROEdIcUZMeF95RzdYREh3dHdzX3JqUl9lajhra3gtVElCc3VOM1FSVEFCUzJnaklURzRWWkVla2UzZkRYckFpNjU3NjFFTGx5YVlYM0FfdlZwRGlzdm9aMGtrMVEyN1owbEVEbGFLYmt3NzFRMzhsNlgzYmtWUmNkek03MGQ0MC1fY2JpaUZJUGNWRGZhNnA?oc=5",
+    "summary": "Abridge launches generative AI tool for emergency medicine with Emory, Johns Hopkins as early adopters Fierce Healthcare",
     "status": "unverified"
   }
 ]
