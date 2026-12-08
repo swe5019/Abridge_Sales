@@ -111,6 +111,17 @@
     ]
   },
   {
+    "id": "n-2026-11-18-11qje9",
+    "date": "2026-11-18",
+    "title": "Ambience Healthcare Launches AI Care Orchestration Suite to Improve Hospital Discharges and Case Mix Index",
+    "source": "HLTH",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON1JzZWx6T3pINXV6VFMzelJYNGFyNV9TQ2tVQzRIUTFDZTZ5SzJaYjJVUmZoZGtlNUxHNFdERUpDUGEwQUR0azZ4LTZpbDNqZzBYVWo1WjlNTDgtb25QNWg1N2xNVTdxYzFnUVFKYnZfazJ4NEZuY3U4ZHU2NmtNTU9LS0kxYzYyZnlPZ3F4OWZUYlVHWVkzR3lNYU5YeHFnN3BiTjdiNVNvMkduOUpvYjhIaVdwb3hDLWJBamlYTU5ScUFoTTZsal9ZNVRYVTc3Y3hV?oc=5",
+    "summary": "Ambience Healthcare Launches AI Care Orchestration Suite to Improve Hospital Discharges and Case Mix Index HLTH",
+    "tags": [
+      "competitor:ambience"
+    ]
+  },
+  {
     "id": "n-2026-11-16-15eml63",
     "date": "2026-11-16",
     "title": "HLTH 2026: Suki unveils agentic OS to automate complex healthcare workflows",
@@ -198,6 +209,18 @@
     "summary": "Abridge vs. DAX Copilot: Ambient AI Scribe Guide CASRAI",
     "tags": [
       "abridge",
+      "competitor:nuance-dax",
+      "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-11-10-1ms4mu4",
+    "date": "2026-11-10",
+    "title": "DAX Copilot vs Dragon Medical One: Ambient AI Scribe vs Speech Recognition",
+    "source": "CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaSE1NaWNVOWo2MTU5TWJzSE9UbE91X2VHb2ROUHBUbWFWeFZBTmxJb1pudDA3YzVMa1hiYXRqWnhCMnBBYnlEc2IxR0l3NEN5SXEwcFJSbFdvZ28?oc=5",
+    "summary": "DAX Copilot vs Dragon Medical One: Ambient AI Scribe vs Speech Recognition CASRAI",
+    "tags": [
       "competitor:nuance-dax",
       "ambient-ai"
     ]
@@ -314,30 +337,6 @@
     "source": "Healthcare IT News",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2c4bm0wcFg4eVNxTUhIYXZocG95a1N6M09OeVZxdGxQbG9FbjRnRWtHYWxVMVpuakhYZDJHQmRsUDc1blowUi0tcDdQdi1zeVJIMk44bkdhTGRTa01PY3J5M1QyNXN3cXFTZ3dnRG1VS3d6UWhkZ1RJd3ZCc0VsSlJsaTd0eHZCbUt1WU11THBEN3FJQ3NqcDNRQzBKUERqc1Y2X3JCank?oc=5",
     "summary": "Medical data crunch poses challenges to ambient AI and clinical agents Healthcare IT News",
-    "tags": [
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-10-15-3cf625",
-    "date": "2026-10-15",
-    "title": "Suki raises $90M to take its AI scribe beyond note-taking",
-    "source": "MarketScale",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzFybEhkd05aNDA0aU9mX0s4bjNadjZxQjBYNmxIUHNVaXBQc1FmTkhTcmhIZHhIYmRTY3dRdkVaaW1jeC1GZXJpTVZnbUQ4ZGZ3VmF0ZDdCV1ltZFVuNnc4YnpJODRuNGRMRmNwd2ltNDd6OTZrWWxOSjFKdGFSTmViYU5aZjY2LWpsaHowQ2pic1ZUSDEwNVVNRE1NZDU0TmxHemJqQXBMZw?oc=5",
-    "summary": "Suki raises $90M to take its AI scribe beyond note-taking MarketScale",
-    "tags": [
-      "competitor:suki",
-      "ambient-ai",
-      "funding"
-    ]
-  },
-  {
-    "id": "n-2026-10-12-e9sofg",
-    "date": "2026-10-12",
-    "title": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings",
-    "source": "Telehealth.org",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlVUMkFMcWNQSzM3eHJyUVpTREI0cVRqWDhCWWVSaklaSTV2eEdJaFhmTmM5bW1DV2k3Y1U2Q0xBa2VEVnNKSkU5LWd3ZkNGcFJrV3NpT1czeGloOWxDaWVWa3pMMXJON1FNWHZpekx5eGhFRW5JRVdwa2oySk9mai1QQVJHU211LXJUaGxRcXpqd1IyZElMbmpaNUNrYlZjblBDQzVKaEFHZ0ZMaDZFVV9R?oc=5",
-    "summary": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings Telehealth.org",
     "tags": [
       "ambient-ai"
     ]
