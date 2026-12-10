@@ -176,17 +176,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-02-05-1yps1mx",
-    "date": "2026-02-05",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2VBVVFySnhJX2FUUHBET0swTEtZaGtBaGxHUlh5TGY3WmtLcEZPc1plS3ZTZGgtWG1hZUV3eGhhN01UOTcxZ3RrSmFqbVJQemN1RmhaMUxCajFnQ2ZHS2UtVkdsTktud2tndC1uVXNYWDgtTmhPcENRWUlqZTNXdmpxSVpVaU5ValFkQkpGM2JpaEpzLUw0UFU4NzBmeFlPdUdvZ2pjZjA5c3BCV2JTYkZBUW5Ndm9ka204OEg2YnFpQQ?oc=5",
-    "summary": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-02-05-1eep63r",
     "date": "2026-02-05",
     "competitorId": "epic-native",
@@ -195,6 +184,17 @@
     "source": "Healthcare Dive",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDNsVElCZGdVdHpmUXoxczRxMWNqdDdURWdqSzlCVzB4Z2pMU1BhbVlVTGNnV3JOcWJsZjJOZGY0MURtbW5DTGxTTHZGOGZFZy0wdDVYWjBUdTZtX2laQnhrN0ZnbjhMa0JYbkNNWnlUeHV6MUpIaUFrcmFacU1DQ3FYMVF0REowaXZUcmlsZVhMSmRZZFVVaHcteklSQ1J6T2ZiTEJKSjdpdw?oc=5",
     "summary": "Epic rolls out AI charting tool as scribe market heats up Healthcare Dive",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2026-02-05-1yps1mx",
+    "date": "2026-02-05",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2VBVVFySnhJX2FUUHBET0swTEtZaGtBaGxHUlh5TGY3WmtLcEZPc1plS3ZTZGgtWG1hZUV3eGhhN01UOTcxZ3RrSmFqbVJQemN1RmhaMUxCajFnQ2ZHS2UtVkdsTktud2tndC1uVXNYWDgtTmhPcENRWUlqZTNXdmpxSVpVaU5ValFkQkpGM2JpaEpzLUw0UFU4NzBmeFlPdUdvZ2pjZjA5c3BCV2JTYkZBUW5Ndm9ka204OEg2YnFpQQ?oc=5",
+    "summary": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features Fierce Healthcare",
     "status": "unverified"
   },
   {
@@ -539,14 +539,14 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-01-30-17byi8x",
-    "date": "2025-01-30",
-    "competitorId": "suki",
-    "competitorName": "Suki Assistant",
-    "title": "Zoom takes Suki partnership to next level",
-    "source": "Healthcare IT News",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWG1HX1N2TWlQX01LeUlJQmdKcUE3ekFuM3JXV3UxRURVQzhEQ0h3UmtPTXJURmxvUG1zcXppZFhDV1psNWF3RlY4X3l0eDBDdlYwa24ydmt5VVBycnFHblh5XzhDb1lZMEpKeklScHlsOUdfOURjWTB5UTFqa1RSSUNn?oc=5",
-    "summary": "Zoom takes Suki partnership to next level Healthcare IT News",
+    "id": "lead-2025-02-04-12j5wiz",
+    "date": "2025-02-04",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing",
+    "source": "MobiHealthNews",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkdKRktlSzJoa0NyMFVPZ3FyOGhlY3JUV0pUM0JNdzFtWFE5V3h2NmE2Wm1mdV9oQlJNaGVvcTU0cWNoMGYtTGRzXzMyczBCT0k2TXhLdFJCYnBPN0FpWW1WMGx1M3p2SUx5eWFoT1UyOXBPdUFQXzlIcS1ESXhfNFprRmllUHpIOUI1dldOWFE2MDJJYlhlZ2djS3lYdlMzZ3dCeXI1aGJFUQ?oc=5",
+    "summary": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing MobiHealthNews",
     "status": "unverified"
   }
 ]

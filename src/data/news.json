@@ -23,17 +23,6 @@
     ]
   },
   {
-    "id": "n-2026-12-02-ce23ll",
-    "date": "2026-12-02",
-    "title": "AI Tracker: Study finds AI can flag critical patient messages",
-    "source": "Modern Healthcare News",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-    "summary": "AI Tracker: Study finds AI can flag critical patient messages Modern Healthcare News",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
     "id": "n-2026-11-25-cetl5x",
     "date": "2026-11-25",
     "title": "Team Support and Staffing Protect Clinicians From Digital and AI Burnout",
@@ -166,18 +155,6 @@
     ]
   },
   {
-    "id": "n-2026-11-10-12etowm",
-    "date": "2026-11-10",
-    "title": "DeepScribe Competitors & Clinical Alternatives",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CZlRidjdmZld0ZjdlNHhkZUxwQzJwZFFaUTlSc2JsdUZoR0lwc1hNTkNFSVdOODRiTDdua1E4cVlPQklMTHdKVkNfM3V0X3FXdHNRY3dYNEZLY29T?oc=5",
-    "summary": "DeepScribe Competitors & Clinical Alternatives CASRAI",
-    "tags": [
-      "competitor:deepscribe",
-      "ambient-ai"
-    ]
-  },
-  {
     "id": "n-2026-11-10-1nuzggm",
     "date": "2026-11-10",
     "title": "Augmedix Competitors: Clinical AI Scribes Compared",
@@ -186,6 +163,18 @@
     "summary": "Augmedix Competitors: Clinical AI Scribes Compared CASRAI",
     "tags": [
       "competitor:augmedix-commure",
+      "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-11-10-12etowm",
+    "date": "2026-11-10",
+    "title": "DeepScribe Competitors & Clinical Alternatives",
+    "source": "CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CZlRidjdmZld0ZjdlNHhkZUxwQzJwZFFaUTlSc2JsdUZoR0lwc1hNTkNFSVdOODRiTDdua1E4cVlPQklMTHdKVkNfM3V0X3FXdHNRY3dYNEZLY29T?oc=5",
+    "summary": "DeepScribe Competitors & Clinical Alternatives CASRAI",
+    "tags": [
+      "competitor:deepscribe",
       "ambient-ai"
     ]
   },
@@ -339,6 +328,19 @@
     "summary": "Medical data crunch poses challenges to ambient AI and clinical agents Healthcare IT News",
     "tags": [
       "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-10-15-3cf625",
+    "date": "2026-10-15",
+    "title": "Suki raises $90M to take its AI scribe beyond note-taking",
+    "source": "MarketScale",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzFybEhkd05aNDA0aU9mX0s4bjNadjZxQjBYNmxIUHNVaXBQc1FmTkhTcmhIZHhIYmRTY3dRdkVaaW1jeC1GZXJpTVZnbUQ4ZGZ3VmF0ZDdCV1ltZFVuNnc4YnpJODRuNGRMRmNwd2ltNDd6OTZrWWxOSjFKdGFSTmViYU5aZjY2LWpsaHowQ2pic1ZUSDEwNVVNRE1NZDU0TmxHemJqQXBMZw?oc=5",
+    "summary": "Suki raises $90M to take its AI scribe beyond note-taking MarketScale",
+    "tags": [
+      "competitor:suki",
+      "ambient-ai",
+      "funding"
     ]
   }
 ]
