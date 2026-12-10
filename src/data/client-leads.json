@@ -176,17 +176,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-02-05-1eep63r",
-    "date": "2026-02-05",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Epic rolls out AI charting tool as scribe market heats up",
-    "source": "Healthcare Dive",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDNsVElCZGdVdHpmUXoxczRxMWNqdDdURWdqSzlCVzB4Z2pMU1BhbVlVTGNnV3JOcWJsZjJOZGY0MURtbW5DTGxTTHZGOGZFZy0wdDVYWjBUdTZtX2laQnhrN0ZnbjhMa0JYbkNNWnlUeHV6MUpIaUFrcmFacU1DQ3FYMVF0REowaXZUcmlsZVhMSmRZZFVVaHcteklSQ1J6T2ZiTEJKSjdpdw?oc=5",
-    "summary": "Epic rolls out AI charting tool as scribe market heats up Healthcare Dive",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-02-05-1yps1mx",
     "date": "2026-02-05",
     "competitorId": "epic-native",
@@ -195,6 +184,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2VBVVFySnhJX2FUUHBET0swTEtZaGtBaGxHUlh5TGY3WmtLcEZPc1plS3ZTZGgtWG1hZUV3eGhhN01UOTcxZ3RrSmFqbVJQemN1RmhaMUxCajFnQ2ZHS2UtVkdsTktud2tndC1uVXNYWDgtTmhPcENRWUlqZTNXdmpxSVpVaU5ValFkQkpGM2JpaEpzLUw0UFU4NzBmeFlPdUdvZ2pjZjA5c3BCV2JTYkZBUW5Ndm9ka204OEg2YnFpQQ?oc=5",
     "summary": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2026-02-05-1eep63r",
+    "date": "2026-02-05",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic rolls out AI charting tool as scribe market heats up",
+    "source": "Healthcare Dive",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdDNsVElCZGdVdHpmUXoxczRxMWNqdDdURWdqSzlCVzB4Z2pMU1BhbVlVTGNnV3JOcWJsZjJOZGY0MURtbW5DTGxTTHZGOGZFZy0wdDVYWjBUdTZtX2laQnhrN0ZnbjhMa0JYbkNNWnlUeHV6MUpIaUFrcmFacU1DQ3FYMVF0REowaXZUcmlsZVhMSmRZZFVVaHcteklSQ1J6T2ZiTEJKSjdpdw?oc=5",
+    "summary": "Epic rolls out AI charting tool as scribe market heats up Healthcare Dive",
     "status": "unverified"
   },
   {
@@ -272,6 +272,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0Uzb0c4UzFLU2xjOUlVT1F0cDZKRXo5Um5wVDRaZlZxSm1OY09FWmJ6RjFKZUVWSFNuZVgwMGx5ckNWUEtrbjZYZVRySHVRVzQwTmxRMUZMM1JFNEZQTU9qMUx5RlA1NjBRV3AybUdiM3V5cFk3UFpYRDh4S2hwRGxaa0VwUG9VVGtyWEJLQkpDZVNmQWFYOC1wWWdEUzM0TVcyRUtscWFRMVAyMFJ6aE03YWsxaV9pVnF4cU9xVGRjbGhPQXBIak8wNGQ?oc=5",
     "summary": "Microsoft debuts Dragon Copilot AI clinical assistant for nurses, expands access to 3rd-party apps, agents Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-10-15-1sx9wat",
+    "date": "2025-10-15",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Northwell to implement Abridge’s AI tool for clinical documentation across 28 hospitals",
+    "source": "DOTmed",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kNWw5ZDlGSmpKV2Y0bWhTbU9PT0RuVnUwcDBPQVN5Y0NyRUZfSXFVTmVUMEhGMS1NcldFbTdoX1FHMl9uOHFuMXlpOTJNUGpF?oc=5",
+    "summary": "Northwell to implement Abridge’s AI tool for clinical documentation across 28 hospitals DOTmed",
     "status": "unverified"
   },
   {
@@ -536,17 +547,6 @@
     "source": "PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFF2bXhqRUROSENwVGd0OW9BdFdfa3VFazNocHJPbllfaV95Vm9OcnpRVm41Uk82cXpYYXZOcGFJSngzX1ZWS3dpVG15d2JjbkpYOGtrU3lfVGU1ODhOYnVoaGZBTERpQ0VHUzRMeEJsSVEwY09NTG9WOEo0cm1UcnhhUk5pUjIyYXlHWkltdmFycE5mci1FSWpWNlUwbUlnTUhmRU5iZGR4ZzR6VVN6MFBVd2o0Si1nMlJxanNyR3BtS1BnVEhpSF9ibHBtel9qajZV?oc=5",
     "summary": "Nabla Expands AI Offering with Dictation to Further Streamline Clinical Workflows PR Newswire",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-02-04-12j5wiz",
-    "date": "2025-02-04",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing",
-    "source": "MobiHealthNews",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkdKRktlSzJoa0NyMFVPZ3FyOGhlY3JUV0pUM0JNdzFtWFE5V3h2NmE2Wm1mdV9oQlJNaGVvcTU0cWNoMGYtTGRzXzMyczBCT0k2TXhLdFJCYnBPN0FpWW1WMGx1M3p2SUx5eWFoT1UyOXBPdUFQXzlIcS1ESXhfNFprRmllUHpIOUI1dldOWFE2MDJJYlhlZ2djS3lYdlMzZ3dCeXI1aGJFUQ?oc=5",
-    "summary": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing MobiHealthNews",
     "status": "unverified"
   }
 ]
