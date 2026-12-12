@@ -121,17 +121,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-04-28-izbf3g",
-    "date": "2026-04-28",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Beth Israel Lahey Health Partners with Heidi to Roll Out Ambient AI Scribing to All Physicians",
-    "source": "HIT Consultant",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOHhGOEplWGllZEM3VkNXOGZla1F6dGxmSXJhcXl1X3RYU282N3VuY0ZiRWFYU1FOS3pTNW9KclhWQ0tpdmU5enhncm92WmFwZjBTVUJGYWNpNzVFaDBDMkRoTFR4R293NUY4TEMyV3Zzb3NKbFYtTjJ1aHFpU1dydmw0UjlDbG9qTHI5MEhB?oc=5",
-    "summary": "Beth Israel Lahey Health Partners with Heidi to Roll Out Ambient AI Scribing to All Physicians HIT Consultant",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-04-20-1dqobru",
     "date": "2026-04-20",
     "competitorId": "ambience",
@@ -231,17 +220,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-12-03-b7cemm",
-    "date": "2025-12-03",
-    "competitorId": "nabla",
-    "competitorName": "Nabla Copilot",
-    "title": "LCMC Health Selects Nabla to Power Systemwide Ambient AI Implementation",
-    "source": "PR Newswire",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOGg4VmJVcXJIcjd0OHNibDRYZkp0d2ZrdEQ5T0N0eDlGSXBseW1UdVdoYmduNHFCdllzVVhodVFVTGpDN1pSU3hUdmgtdWhPLWVfNG1aUHJqdzhyZENJLVlYQmJpZkZNWjRwZWhVUmo1dE9WWlFiZHpXUTc1dTlEbEJIQU53QTNPbEJib2k4dllEVEN2cXpxZkdKWkYzQ3daTHA0ZlRkcU5tcmwtLW1jOWVyQjhjU0YyV0czOXVMVFZxODhwd2c?oc=5",
-    "summary": "LCMC Health Selects Nabla to Power Systemwide Ambient AI Implementation PR Newswire",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-11-25-1n0hx56",
     "date": "2025-11-25",
     "competitorId": "epic-native",
@@ -305,6 +283,17 @@
     "source": "Business Wire",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdXkyU1RZMEwtTk1MQXZweGFFR21qYkV2TVFqbGd5TmQySVlzaFpoTU00VWk5aEtDSkM1dzh0Y050bkZLaWN6Z1BVbDNla1VXY1l0TWNzYUZ6d09hdjhLenZhT0Z5VHg3ZmlqcEN1X3NSeFpjNVpkSDJ4WkNvR0pfRkx5UDlOMXFKSl9vVDkzd2x0YWJCOEtPdF9jYTJXVVFxMFRvMUZWQ096Q2RGcmJoWVJ0LU1XbTBzZThpQTZRRjlUVkk3SThyLXB4MUVqUWwwRzNnbDhOT1ZaNTA?oc=5",
     "summary": "Insight Health AI Scribe Achieves Epic Toolbox Designation for Ambient Note Generation Business Wire",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-10-09-1flmyfx",
+    "date": "2025-10-09",
+    "competitorId": "nabla",
+    "competitorName": "Nabla Copilot",
+    "title": "30+ Provider Groups Adopt Nabla's Ambient AI Through the athenahealth Marketplace in First Year",
+    "source": "PR Newswire",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGlQcVdaR1NsamN2XzRMekZiU21IYjZHOWhNVVM5UWN6RzFhMWVaaWhzbjRhS0ZINTVFY1h6T2VTeV91b05GOElxTzZSRU4waWQwWXFXc2E3a0kyRDFqc0NINU9BZzdHLVFjemJYakZfZEFhdU8tTEJ3cWZ4cUo2Mm9NVHVMaXRqLVZXRXRrU1p0cHdrNDAtWjUzdG9lN1hLbzRrOEJ0Y2IxYXFhbkhIVi02NThQcXVRQXVMYkpOVHNQSU5UY3FKbEJpS190QlJlcHc1ckduQXREeWxzT0t4dWNoVQ?oc=5",
+    "summary": "30+ Provider Groups Adopt Nabla's Ambient AI Through the athenahealth Marketplace in First Year PR Newswire",
     "status": "unverified"
   },
   {
@@ -547,6 +536,17 @@
     "source": "PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFF2bXhqRUROSENwVGd0OW9BdFdfa3VFazNocHJPbllfaV95Vm9OcnpRVm41Uk82cXpYYXZOcGFJSngzX1ZWS3dpVG15d2JjbkpYOGtrU3lfVGU1ODhOYnVoaGZBTERpQ0VHUzRMeEJsSVEwY09NTG9WOEo0cm1UcnhhUk5pUjIyYXlHWkltdmFycE5mci1FSWpWNlUwbUlnTUhmRU5iZGR4ZzR6VVN6MFBVd2o0Si1nMlJxanNyR3BtS1BnVEhpSF9ibHBtel9qajZV?oc=5",
     "summary": "Nabla Expands AI Offering with Dictation to Further Streamline Clinical Workflows PR Newswire",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-02-04-12j5wiz",
+    "date": "2025-02-04",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing",
+    "source": "MobiHealthNews",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkdKRktlSzJoa0NyMFVPZ3FyOGhlY3JUV0pUM0JNdzFtWFE5V3h2NmE2Wm1mdV9oQlJNaGVvcTU0cWNoMGYtTGRzXzMyczBCT0k2TXhLdFJCYnBPN0FpWW1WMGx1M3p2SUx5eWFoT1UyOXBPdUFQXzlIcS1ESXhfNFprRmllUHpIOUI1dldOWFE2MDJJYlhlZ2djS3lYdlMzZ3dCeXI1aGJFUQ?oc=5",
+    "summary": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing MobiHealthNews",
     "status": "unverified"
   }
 ]

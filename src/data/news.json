@@ -23,6 +23,17 @@
     ]
   },
   {
+    "id": "n-2026-12-02-ce23ll",
+    "date": "2026-12-02",
+    "title": "AI Tracker: Study finds AI can flag critical patient messages",
+    "source": "Modern Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
+    "summary": "AI Tracker: Study finds AI can flag critical patient messages Modern Healthcare",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
     "id": "n-2026-11-25-cetl5x",
     "date": "2026-11-25",
     "title": "Team Support and Staffing Protect Clinicians From Digital and AI Burnout",
@@ -111,17 +122,6 @@
     ]
   },
   {
-    "id": "n-2026-11-18-11qje9",
-    "date": "2026-11-18",
-    "title": "Ambience Healthcare Launches AI Care Orchestration Suite to Improve Hospital Discharges and Case Mix Index",
-    "source": "HLTH",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxON1JzZWx6T3pINXV6VFMzelJYNGFyNV9TQ2tVQzRIUTFDZTZ5SzJaYjJVUmZoZGtlNUxHNFdERUpDUGEwQUR0azZ4LTZpbDNqZzBYVWo1WjlNTDgtb25QNWg1N2xNVTdxYzFnUVFKYnZfazJ4NEZuY3U4ZHU2NmtNTU9LS0kxYzYyZnlPZ3F4OWZUYlVHWVkzR3lNYU5YeHFnN3BiTjdiNVNvMkduOUpvYjhIaVdwb3hDLWJBamlYTU5ScUFoTTZsal9ZNVRYVTc3Y3hV?oc=5",
-    "summary": "Ambience Healthcare Launches AI Care Orchestration Suite to Improve Hospital Discharges and Case Mix Index HLTH",
-    "tags": [
-      "competitor:ambience"
-    ]
-  },
-  {
     "id": "n-2026-11-16-15eml63",
     "date": "2026-11-16",
     "title": "HLTH 2026: Suki unveils agentic OS to automate complex healthcare workflows",
@@ -133,13 +133,14 @@
     ]
   },
   {
-    "id": "n-2026-11-10-1an5u6l",
+    "id": "n-2026-11-10-12etowm",
     "date": "2026-11-10",
-    "title": "Cerner AI Scribe: PowerChart & FHIR Workflows",
+    "title": "DeepScribe Competitors & Clinical Alternatives",
     "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PQ2gxcFEyeEdOZzA5REVfUS1rWFJLWjVSM0tlbk5DaUs5UzVSbVJaXzU0bGNtTTRMdlpUUHFzaHBESmZsa1l1ZkVqdi1kNnRxSUZBTQ?oc=5",
-    "summary": "Cerner AI Scribe: PowerChart & FHIR Workflows CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CZlRidjdmZld0ZjdlNHhkZUxwQzJwZFFaUTlSc2JsdUZoR0lwc1hNTkNFSVdOODRiTDdua1E4cVlPQklMTHdKVkNfM3V0X3FXdHNRY3dYNEZLY29T?oc=5",
+    "summary": "DeepScribe Competitors & Clinical Alternatives CASRAI",
     "tags": [
+      "competitor:deepscribe",
       "ambient-ai"
     ]
   },
@@ -156,14 +157,13 @@
     ]
   },
   {
-    "id": "n-2026-11-10-12etowm",
+    "id": "n-2026-11-10-1an5u6l",
     "date": "2026-11-10",
-    "title": "DeepScribe Competitors & Clinical Alternatives",
+    "title": "Cerner AI Scribe: PowerChart & FHIR Workflows",
     "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CZlRidjdmZld0ZjdlNHhkZUxwQzJwZFFaUTlSc2JsdUZoR0lwc1hNTkNFSVdOODRiTDdua1E4cVlPQklMTHdKVkNfM3V0X3FXdHNRY3dYNEZLY29T?oc=5",
-    "summary": "DeepScribe Competitors & Clinical Alternatives CASRAI",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PQ2gxcFEyeEdOZzA5REVfUS1rWFJLWjVSM0tlbk5DaUs5UzVSbVJaXzU0bGNtTTRMdlpUUHFzaHBESmZsa1l1ZkVqdi1kNnRxSUZBTQ?oc=5",
+    "summary": "Cerner AI Scribe: PowerChart & FHIR Workflows CASRAI",
     "tags": [
-      "competitor:deepscribe",
       "ambient-ai"
     ]
   },
