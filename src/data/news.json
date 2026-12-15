@@ -56,14 +56,14 @@
     ]
   },
   {
-    "id": "n-2026-11-25-cetl5x",
-    "date": "2026-11-25",
-    "title": "Team Support and Staffing Protect Clinicians From Digital and AI Burnout",
-    "source": "Bioengineer.org",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXBmeXROblJQVVRlWWJEUjNfcXZFb1JoWkFyQUoxbGhvMy1qVWlGSlZ5WG9nN0Z5and1XzRjZjl1WnlJOGpSZVEwM0pPdjFVbjNmWjBGOGY0dXRFOXdaZFItRm93QS1DaUxQZDBiZThYR0QzYVlObDZKVnFqWExSaWVNN2l4ZU1QWXdyU25LVEJ5OEdfdG9kVk42V3ZoQQ?oc=5",
-    "summary": "Team Support and Staffing Protect Clinicians From Digital and AI Burnout Bioengineer.org",
+    "id": "n-2026-11-27-1vdfxbf",
+    "date": "2026-11-27",
+    "title": "Dayton Children's Hospital Sued Over AI Tool That Allegedly Recorded Kids' Visits",
+    "source": "Hoodline",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVZtRk11aHRJX1JyUGszNFZSN0c2RlN2ZkpiUk9LbFlrNTZvY0RXOXJSTjhVdHFMWDNGYWZYeHVsNW9rNTFRM1RUX3RXZ2NlQXVod21pVGtQWUVVb1pnYzZvVlh3bFpBblQ4ZDVWenp4UUwzcUR4Q2tCVUN1OWpZcnFNZmllSnNlLThOT1Y5M3RKalJpQlNFRFJjalZWdHFtRm9NZDRORzYzbG9KUHRN?oc=5",
+    "summary": "Dayton Children's Hospital Sued Over AI Tool That Allegedly Recorded Kids' Visits Hoodline",
     "tags": [
-      "burnout"
+      "industry"
     ]
   },
   {
@@ -122,17 +122,6 @@
     ]
   },
   {
-    "id": "n-2026-11-18-151dahw",
-    "date": "2026-11-18",
-    "title": "HLTH 2026: Elevance Health uses AI to speed prior authorization",
-    "source": "Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2VlpFM2tMVmE2aWU1LTZTT3FoZzNkY2RoaERXRVlFWklBYktFQS1wWjFyV0FOU0dvSTFuWk01RlQtNWdjemxESnpSaHNXb0NWR0RXQ0p5ajM3VlhLeDQtWGVSb0VIbTZQTDN0Nzk5S3FWOTI2b1lZSnFBVQ?oc=5",
-    "summary": "HLTH 2026: Elevance Health uses AI to speed prior authorization Modern Healthcare",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
     "id": "n-2026-11-18-11qje9",
     "date": "2026-11-18",
     "title": "Ambience Healthcare Launches AI Care Orchestration Suite to Improve Hospital Discharges and Case Mix Index",
@@ -141,6 +130,17 @@
     "summary": "Ambience Healthcare Launches AI Care Orchestration Suite to Improve Hospital Discharges and Case Mix Index HLTH",
     "tags": [
       "competitor:ambience"
+    ]
+  },
+  {
+    "id": "n-2026-11-18-151dahw",
+    "date": "2026-11-18",
+    "title": "HLTH 2026: Elevance Health uses AI to speed prior authorization",
+    "source": "Modern Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA2VlpFM2tMVmE2aWU1LTZTT3FoZzNkY2RoaERXRVlFWklBYktFQS1wWjFyV0FOU0dvSTFuWk01RlQtNWdjemxESnpSaHNXb0NWR0RXQ0p5ajM3VlhLeDQtWGVSb0VIbTZQTDN0Nzk5S3FWOTI2b1lZSnFBVQ?oc=5",
+    "summary": "HLTH 2026: Elevance Health uses AI to speed prior authorization Modern Healthcare",
+    "tags": [
+      "industry"
     ]
   },
   {
@@ -155,6 +155,28 @@
     ]
   },
   {
+    "id": "n-2026-11-17-16ofyuk",
+    "date": "2026-11-17",
+    "title": "As use of AI scribes spreads, researchers propose a framework for preparing medical trainees",
+    "source": "Medical Xpress",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPclpHX0NmNHZaX2szeENCak5xc0l2eC1hREFVaVU2eVpnMjVFV1VTQ250cVRsQ3V4N0ctcXNrUVBCNEVld25vSG9sd1V2V25iTVJGajYtdmE4bXRlSWIyWEdOMko0Wi12b0RLbVhNdVBiVUNqOHB4aDVHTGRVUmlETFh4ZFBWSVBN?oc=5",
+    "summary": "As use of AI scribes spreads, researchers propose a framework for preparing medical trainees Medical Xpress",
+    "tags": [
+      "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-11-16-1g2wfw0",
+    "date": "2026-11-16",
+    "title": "HLTH 2026: CVS Health, Cigna and Abridge collaborating with OpenAI to test computer-use agents",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYW5SbUVRNTZWcF9IN2d1S0xzV1VlRE5GTHlweDVlZFlBc2dVOXVVN2FBVkl0di00VVdnREtoUGEzcFYyS1lCNmJQUW5zSG9FdTl5QWFabEFXTHpra2ZWTl85YmU2ZDNfOG5mOUhwVlNLMzRuRG9KdDdJclc1NXRmcGVQS2pBRjhQMkFJVTJDb0pyZmhrWmNCc242UjFKVUpUc004ZHhPRjBFS2MzZ09LMkI4dUN2ZHJoWUtJUzhaTVRsNjV6dGFwZl9mSWs?oc=5",
+    "summary": "HLTH 2026: CVS Health, Cigna and Abridge collaborating with OpenAI to test computer-use agents Fierce Healthcare",
+    "tags": [
+      "abridge"
+    ]
+  },
+  {
     "id": "n-2026-11-16-15eml63",
     "date": "2026-11-16",
     "title": "HLTH 2026: Suki unveils agentic OS to automate complex healthcare workflows",
@@ -166,113 +188,25 @@
     ]
   },
   {
-    "id": "n-2026-11-10-12etowm",
-    "date": "2026-11-10",
-    "title": "DeepScribe Competitors & Clinical Alternatives",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CZlRidjdmZld0ZjdlNHhkZUxwQzJwZFFaUTlSc2JsdUZoR0lwc1hNTkNFSVdOODRiTDdua1E4cVlPQklMTHdKVkNfM3V0X3FXdHNRY3dYNEZLY29T?oc=5",
-    "summary": "DeepScribe Competitors & Clinical Alternatives CASRAI",
-    "tags": [
-      "competitor:deepscribe",
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-10-1nuzggm",
-    "date": "2026-11-10",
-    "title": "Augmedix Competitors: Clinical AI Scribes Compared",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qczN6VlpHSTRIOHhYdDN5YnBQanZtMVkwVC13Qld1SlFGY183cnJzaTFmZy16emVxRlQ4NENMbjlpb2FnZFBGYXFhTFpJMGNZOWxQUi1fNVRXZw?oc=5",
-    "summary": "Augmedix Competitors: Clinical AI Scribes Compared CASRAI",
-    "tags": [
-      "competitor:augmedix-commure",
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-10-1an5u6l",
-    "date": "2026-11-10",
-    "title": "Cerner AI Scribe: PowerChart & FHIR Workflows",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5PQ2gxcFEyeEdOZzA5REVfUS1rWFJLWjVSM0tlbk5DaUs5UzVSbVJaXzU0bGNtTTRMdlpUUHFzaHBESmZsa1l1ZkVqdi1kNnRxSUZBTQ?oc=5",
-    "summary": "Cerner AI Scribe: PowerChart & FHIR Workflows CASRAI",
+    "id": "n-2026-11-13-1wrwzz6",
+    "date": "2026-11-13",
+    "title": "Corewell Health's ambient AI cuts nursing documentation time by 52%",
+    "source": "Healthcare IT News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV202UVNrTGNNV2ptYmhidmZ1bGd1amVOcWlid2tyQVNNMXRXcFF0M2Rta2p5ZGtfY2ltejV3aXJPdXhjX0RkMlE4UnNhc0JPUTZheFB0QW5USUN4NHJXb2NpczY3NjQ0RmdKRV9qZjh1YmU5RGNaa0ZaOG52U2JpbDR0YVZ6b29QQXZXSC1icmZfMmxQZGJpM05ldVp2c2lZOFE?oc=5",
+    "summary": "Corewell Health's ambient AI cuts nursing documentation time by 52% Healthcare IT News",
     "tags": [
       "ambient-ai"
     ]
   },
   {
-    "id": "n-2026-11-10-1amaoyt",
-    "date": "2026-11-10",
-    "title": "AdvancedMD AI Scribe: Native AI Clinical Assistant, Marketplace Ambient Integrations & EHR Note Templates",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZUw0cUhudlZoSUo2Q2NMd3c4VEdwQ0wxTDJ5U2JrbkV0MmEtYW9aYUVpNnVqNFI2c0NZbmZrdEl0LTVIaUk2bm9BeW9LYUU1LXkyUnFoN2Utdw?oc=5",
-    "summary": "AdvancedMD AI Scribe: Native AI Clinical Assistant, Marketplace Ambient Integrations & EHR Note Templates CASRAI",
+    "id": "n-2026-11-11-14eychm",
+    "date": "2026-11-11",
+    "title": "How the VA is using AI to support care for vets",
+    "source": "Healthcare IT News",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVVvWWhIUVJQQ054NXppOFpqVzZqUXY0VHJYN2ZNREVXbVJEeFBYSzhrOWtVR3ZhSzNyUC1vcFZkclpEUG1FOUlHaDFOci1INEU3QVhhcTIwanpIS2tnWlRCNlZ2T3JVdnR1cnJsOVNONGhfcktPd2xhZzJGYlZ5WjVKZmVoeFFyVjl5Sg?oc=5",
+    "summary": "How the VA is using AI to support care for vets Healthcare IT News",
     "tags": [
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-10-fa6v8u",
-    "date": "2026-11-10",
-    "title": "Abridge vs. DAX Copilot: Ambient AI Scribe Guide",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qellUV3VBaXF1eHZ0T0ZUcjdlbTBQNXFGOXlGcnVhT1pNVFpEd09jcFZjUTllSC12eGtiWjVqX3dnSWhrQWVtcVJEanZpWjAteEE?oc=5",
-    "summary": "Abridge vs. DAX Copilot: Ambient AI Scribe Guide CASRAI",
-    "tags": [
-      "abridge",
-      "competitor:nuance-dax",
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-10-1ms4mu4",
-    "date": "2026-11-10",
-    "title": "DAX Copilot vs Dragon Medical One: Ambient AI Scribe vs Speech Recognition",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaSE1NaWNVOWo2MTU5TWJzSE9UbE91X2VHb2ROUHBUbWFWeFZBTmxJb1pudDA3YzVMa1hiYXRqWnhCMnBBYnlEc2IxR0l3NEN5SXEwcFJSbFdvZ28?oc=5",
-    "summary": "DAX Copilot vs Dragon Medical One: Ambient AI Scribe vs Speech Recognition CASRAI",
-    "tags": [
-      "competitor:nuance-dax",
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-10-10fj97l",
-    "date": "2026-11-10",
-    "title": "Physician Burnout & the EHR: 7 Core Audit-Log Metrics (WOW8, TPT8, TIB8), Epic Signal & Ambient AI Mitigation",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40ckF3dGJFa2JzM3V1NlJSRTVNdjBOYVRrZ0VJTjZNQlI2bi1SZFhNcXh5cjhYbWxZYXQxdTNYYWVJZEpTQVI1VXB5MjZDWjc5Vk90VEY5LVhFRjA?oc=5",
-    "summary": "Physician Burnout & the EHR: 7 Core Audit-Log Metrics (WOW8, TPT8, TIB8), Epic Signal & Ambient AI Mitigation CASRAI",
-    "tags": [
-      "competitor:epic-native",
-      "ambient-ai",
-      "burnout"
-    ]
-  },
-  {
-    "id": "n-2026-11-09-1s5u0py",
-    "date": "2026-11-09",
-    "title": "Abridge AI: Ambient Clinical Documentation & Epic",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDeWI1MWhWaEdnMkEwd1RVUGgzcnF0TGF1c05VaHpncURtbHMzWUdoY1NQdUQtTTZ5azZyUGlGbHpPSHZfMm1kR2hNVFg?oc=5",
-    "summary": "Abridge AI: Ambient Clinical Documentation & Epic CASRAI",
-    "tags": [
-      "abridge",
-      "competitor:epic-native",
-      "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-09-ni6gg4",
-    "date": "2026-11-09",
-    "title": "DAX Copilot (Dragon Copilot): Epic & Ambient AI",
-    "source": "CASRAI",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGMDVKWS1sVThZTV9CWDMzZzltNU43WTZheDBqdk1fYWsxVVg0cTlkczFFTjlOR2NpbG16alNJNUREVmI5V3k3ak9GaVEyUQ?oc=5",
-    "summary": "DAX Copilot (Dragon Copilot): Epic & Ambient AI CASRAI",
-    "tags": [
-      "competitor:nuance-dax",
-      "competitor:epic-native",
-      "ambient-ai"
+      "industry"
     ]
   },
   {
@@ -337,6 +271,63 @@
     "source": "Amazon Web Services (AWS)",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVy0yRU54N25GS01PLWZlb3lVY3QtYlJvODdrai1YbWlvNkZLU3BfdHliczVzcDRVeVZuU29ZZDZKYUNzN3VtNkpDZjVwRVpNRktvOEJ3aFJTRllQZWdYRWlRUXpIZ1hfLUNsTFBTQ1JDM3l6VWtFcUphV1luU01POVplWi15V2UyNjBEVXA5QQ?oc=5",
     "summary": "The rise of conversational AI in healthcare | Amazon Web Services Amazon Web Services (AWS)",
+    "tags": [
+      "industry"
+    ]
+  },
+  {
+    "id": "n-2026-10-16-13rf9pd",
+    "date": "2026-10-16",
+    "title": "Medical data crunch poses challenges to ambient AI and clinical agents",
+    "source": "Healthcare IT News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2c4bm0wcFg4eVNxTUhIYXZocG95a1N6M09OeVZxdGxQbG9FbjRnRWtHYWxVMVpuakhYZDJHQmRsUDc1blowUi0tcDdQdi1zeVJIMk44bkdhTGRTa01PY3J5M1QyNXN3cXFTZ3dnRG1VS3d6UWhkZ1RJd3ZCc0VsSlJsaTd0eHZCbUt1WU11THBEN3FJQ3NqcDNRQzBKUERqc1Y2X3JCank?oc=5",
+    "summary": "Medical data crunch poses challenges to ambient AI and clinical agents Healthcare IT News",
+    "tags": [
+      "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-10-15-3cf625",
+    "date": "2026-10-15",
+    "title": "Suki raises $90M to take its AI scribe beyond note-taking",
+    "source": "MarketScale",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzFybEhkd05aNDA0aU9mX0s4bjNadjZxQjBYNmxIUHNVaXBQc1FmTkhTcmhIZHhIYmRTY3dRdkVaaW1jeC1GZXJpTVZnbUQ4ZGZ3VmF0ZDdCV1ltZFVuNnc4YnpJODRuNGRMRmNwd2ltNDd6OTZrWWxOSjFKdGFSTmViYU5aZjY2LWpsaHowQ2pic1ZUSDEwNVVNRE1NZDU0TmxHemJqQXBMZw?oc=5",
+    "summary": "Suki raises $90M to take its AI scribe beyond note-taking MarketScale",
+    "tags": [
+      "competitor:suki",
+      "ambient-ai",
+      "funding"
+    ]
+  },
+  {
+    "id": "n-2026-10-12-e9sofg",
+    "date": "2026-10-12",
+    "title": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings",
+    "source": "Telehealth.org",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlVUMkFMcWNQSzM3eHJyUVpTREI0cVRqWDhCWWVSaklaSTV2eEdJaFhmTmM5bW1DV2k3Y1U2Q0xBa2VEVnNKSkU5LWd3ZkNGcFJrV3NpT1czeGloOWxDaWVWa3pMMXJON1FNWHZpekx5eGhFRW5JRVdwa2oySk9mai1QQVJHU211LXJUaGxRcXpqd1IyZElMbmpaNUNrYlZjblBDQzVKaEFHZ0ZMaDZFVV9R?oc=5",
+    "summary": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings Telehealth.org",
+    "tags": [
+      "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-10-09-1ivmpix",
+    "date": "2026-10-09",
+    "title": "Abridge, University of Texas System enter enterprise-wide agreement for expanded AI-enabled care",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVVYUE85cXFzQ29JT0dNSHl4UjF2RWt2aXl1Z2MtS0pxVGtwX1ZtZkFBOUFqRjFFTEJGRWNOYzgyNEFoZ0c2TjNtMGVDRlduOVZaM20wVzRjYVFVdFBHWlkwYm96M1ZGZVlCTGZ1TDRPX0RZZnFrMWVpcU5fRmwyeU1ybll2RWxGbmZ6bEtmT2pSczhyUzFLT1lvSmZwQkJzY2ZvSVFIX0dNSUFxa1g0Y3FRX3o1NEtUc1I4TGVpNEJsSVBDR1QyQkVXZXI?oc=5",
+    "summary": "Abridge, University of Texas System enter enterprise-wide agreement for expanded AI-enabled care Fierce Healthcare",
+    "tags": [
+      "abridge"
+    ]
+  },
+  {
+    "id": "n-2026-10-07-833f8h",
+    "date": "2026-10-07",
+    "title": "Teladoc Health unveils new AI capabilities within Solo platform for hospitals",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZEVLTjJYUE82TjJ0bjYyMThuYWdnSVl6YzlzWkZIWTNZcmxPX2lHZmkyX2hyVnoxYnpoNFMwR2lncWxvRXJzZGtuYm92N1hWRi1Jay1kWUVfeEZadEtEUmlEc1QtLVZUSkJpN013bEdSXy05cmFrRVdEbVJybEFlSEdzWEJuV29HVXFydTRGLTBPeENDZC1nNmxFTjRkc1QxamlEWXJTRVB0SV9vZ1cwRkJPemlwQXNVWWZwWi1Taw?oc=5",
+    "summary": "Teladoc Health unveils new AI capabilities within Solo platform for hospitals Fierce Healthcare",
     "tags": [
       "industry"
     ]
