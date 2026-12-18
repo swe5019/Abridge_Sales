@@ -33,17 +33,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-11-12-1nqo5kt",
-    "date": "2026-11-12",
-    "competitorId": "nuance-dax",
-    "competitorName": "DAX Copilot",
-    "title": "Ohio State Wexner Medical Center and Microsoft Announce Five-Year Partnership to Develop Smart Hospitals",
-    "source": "Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDFzdGpPQ1RJbkc4Y3I1anR3b2E1d1NmQXhZTG1keWl4Ukk4OFllMUlUZmlYekNXUmFGeVVmMmNNN3ZaeURkM2lFenc0ejhrbGFqbjB3ZnhCRUhQbl95UmlBNHlQbUZBSm94Q19WanotMU1LQVdNbVZpT1BhZG5fNE9LdmJ6UDR6WGVFd3Z1VXhXcHFLVloyZGNrMUpTWnVyNWJMRHF4ZEY2NVFPWURaMVFnYzduRmg4M2pTOF9NTnQ2YUdUMmx4RnlSaFMwWXQ2VWQ5Vw?oc=5",
-    "summary": "Ohio State Wexner Medical Center and Microsoft Announce Five-Year Partnership to Develop Smart Hospitals Digital Health News",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-11-10-xqwi7j",
     "date": "2026-11-10",
     "competitorId": "nuance-dax",
@@ -352,17 +341,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-07-01-vtg5fi",
-    "date": "2025-07-01",
-    "competitorId": "suki",
-    "competitorName": "Suki Assistant",
-    "title": "Suki expands integration with Meditech's EHR platform",
-    "source": "MobiHealthNews",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObV9NSVFqeWM1cDdEVy0yM0lSQVFGcU12OHM2RHlSN3lScUVMWVphWmRMY0hRd1pDUDlzbHg0TEZCTFQ4VE9oVDVPcE01MUZORjM1Yk9XYklzcWwxQldiTnlzZEYzSzJ6SWZUQlBrbWl5MDR3NVN3bEUtOF9zUzJWelRwY1JxcmpLZExn?oc=5",
-    "summary": "Suki expands integration with Meditech's EHR platform MobiHealthNews",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-06-25-5n6wkq",
     "date": "2025-06-25",
     "competitorId": "augmedix-commure",
@@ -547,6 +525,28 @@
     "source": "Modern Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
     "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-10-1wzxpvl",
+    "date": "2025-01-10",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Duke Health and Abridge partner on AI for clinical documentation",
+    "source": "Healthcare Finance News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnNlaTN0UkxELWhtNGJkRHRmb1pPSTg5LWNnaFA0S3FRci14ZUhrcExyU3RBZDBMTV9tVEZLUVdDd1owY1NCcW9VV1Y1RHZkcWVXX1MxeklJcDh3clVWYlJxcEd4bEREdUg0MHVjVUNoXzZLbEEzZWtwUUFFbmhubXRyQWhYZ2VWZmk2ZU9KblB5Qm9seU5oVWVGZTgtZjR4a3c?oc=5",
+    "summary": "Duke Health and Abridge partner on AI for clinical documentation Healthcare Finance News",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-12-18-plvz2e",
+    "date": "2024-12-18",
+    "competitorId": "suki",
+    "competitorName": "Suki Assistant",
+    "title": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm42WHRpUFpDeFNRTUkzcW1GRDBTUm94VGdCdlR1bFZveXBHdUJtZ21rcXdUcGJ1bTg0RTJUTzBrWnFvSVdBMTZRbkY2X1BmdFpLMS16QkdJcjF1VmY4aDM3YkwxOVE2alNQUXI2d2x0Qi0td1ZESGw5UE55dFVKbEU3Wmlkck1nbFRxRk9oTkNSSVR4YldVNWFZcnktaEnSAaQBQVVfeXFMT2hlS2tJMzlyRTZ1aGgwdDMxMVlkX20zUVZoaV95d28tcndIM1B3eHFLZFlYdXUtQ182cFp1XzhUcUpFVG9JWTdzYWx2a08tOXZPZVRGckJreHZJUjh2U3JFbGhUQy04Rm5kZlo4SnI1bDZqNWNKb2dNck5FTDc0NlpGVkpkZHRpVXZMN3luWmU3b1NQbEh2aFJ0ZmF6UUZpY01xRVM?oc=5",
+    "summary": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians CNBC",
     "status": "unverified"
   }
 ]
