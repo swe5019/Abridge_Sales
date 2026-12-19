@@ -1,16 +1,5 @@
 [
   {
-    "id": "n-2026-12-19-1t7rn37",
-    "date": "2026-12-19",
-    "title": "AI Tracker: Ellipsis Health lands $70M",
-    "source": "Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-    "summary": "AI Tracker: Ellipsis Health lands $70M Modern Healthcare",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
     "id": "n-2026-12-17-br65xg",
     "date": "2026-12-17",
     "title": "Cleveland Clinic's 'Zero Keystrokes' Vision: AI revolutionises healthcare documentation",
@@ -333,6 +322,17 @@
     "summary": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings Telehealth.org",
     "tags": [
       "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-10-09-1ivmpix",
+    "date": "2026-10-09",
+    "title": "Abridge, University of Texas System enter enterprise-wide agreement for expanded AI-enabled care",
+    "source": "Fierce Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVVYUE85cXFzQ29JT0dNSHl4UjF2RWt2aXl1Z2MtS0pxVGtwX1ZtZkFBOUFqRjFFTEJGRWNOYzgyNEFoZ0c2TjNtMGVDRlduOVZaM20wVzRjYVFVdFBHWlkwYm96M1ZGZVlCTGZ1TDRPX0RZZnFrMWVpcU5fRmwyeU1ybll2RWxGbmZ6bEtmT2pSczhyUzFLT1lvSmZwQkJzY2ZvSVFIX0dNSUFxa1g0Y3FRX3o1NEtUc1I4TGVpNEJsSVBDR1QyQkVXZXI?oc=5",
+    "summary": "Abridge, University of Texas System enter enterprise-wide agreement for expanded AI-enabled care Fierce Healthcare",
+    "tags": [
+      "abridge"
     ]
   }
 ]

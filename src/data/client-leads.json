@@ -33,17 +33,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-11-12-1nqo5kt",
-    "date": "2026-11-12",
-    "competitorId": "nuance-dax",
-    "competitorName": "DAX Copilot",
-    "title": "Ohio State Wexner Medical Center and Microsoft Announce Five-Year Partnership to Develop Smart Hospitals",
-    "source": "Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdDFzdGpPQ1RJbkc4Y3I1anR3b2E1d1NmQXhZTG1keWl4Ukk4OFllMUlUZmlYekNXUmFGeVVmMmNNN3ZaeURkM2lFenc0ejhrbGFqbjB3ZnhCRUhQbl95UmlBNHlQbUZBSm94Q19WanotMU1LQVdNbVZpT1BhZG5fNE9LdmJ6UDR6WGVFd3Z1VXhXcHFLVloyZGNrMUpTWnVyNWJMRHF4ZEY2NVFPWURaMVFnYzduRmg4M2pTOF9NTnQ2YUdUMmx4RnlSaFMwWXQ2VWQ5Vw?oc=5",
-    "summary": "Ohio State Wexner Medical Center and Microsoft Announce Five-Year Partnership to Develop Smart Hospitals Digital Health News",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-11-10-xqwi7j",
     "date": "2026-11-10",
     "competitorId": "nuance-dax",
@@ -253,6 +242,17 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2025-11-09-1ndk917",
+    "date": "2025-11-09",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "DRH Health expanding AI technology into clinical documentation",
+    "source": "Healthcare Finance News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPanlGM01NVTdGMWtTRXdQeVhvbExPS3duWVlUd09NcVAxRkZmZDlia2RnZlRVWlQwTVBPT1Qtd0lMd3FTTllXZUtCQl9walhHdnRiZG1EUnRpaWZSTW90MlI3MVBvYVEteUlFNDRLQkt6NHNoSktqbXVXYjVvcWJBRFNHOW5xaGI0akhCZWotUjhUUVVRcUlmVGdJSUhySExJRWc?oc=5",
+    "summary": "DRH Health expanding AI technology into clinical documentation Healthcare Finance News",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2025-10-30-1u6vsmm",
     "date": "2025-10-30",
     "competitorId": "suki",
@@ -272,6 +272,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0Uzb0c4UzFLU2xjOUlVT1F0cDZKRXo5Um5wVDRaZlZxSm1OY09FWmJ6RjFKZUVWSFNuZVgwMGx5ckNWUEtrbjZYZVRySHVRVzQwTmxRMUZMM1JFNEZQTU9qMUx5RlA1NjBRV3AybUdiM3V5cFk3UFpYRDh4S2hwRGxaa0VwUG9VVGtyWEJLQkpDZVNmQWFYOC1wWWdEUzM0TVcyRUtscWFRMVAyMFJ6aE03YWsxaV9pVnF4cU9xVGRjbGhPQXBIak8wNGQ?oc=5",
     "summary": "Microsoft debuts Dragon Copilot AI clinical assistant for nurses, expands access to 3rd-party apps, agents Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-10-16-sg1560",
+    "date": "2025-10-16",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Extending AI impact at HLTH 2025: Dragon Copilot scales across care teams, partners, and geographies",
+    "source": "Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTnZiNGlsQzByNEdYd3h5YTVaOWlVdDV6N3plTEdmajk2UmJTNExZbjEwdk5mR3ZKU1F0bWI2bnhTa1pjUzJQd2FDUVM0d1ZSbWFGak5zWmxTbUlRdW4zSGhVdGhFZWp4ZE5SRzhiX0NjNHZJSDduQlVtQWRLMm9LS2xUNEFreHRRSUZTdDd1aFRwUkF1LXp0dWJRcURvZTljNDBNckw0SVBkTWhGY1VsQUNHb3FEM3o3cGRCVmFaaXBYLXVqbElUQmtManViLS1WbWlucnpqbnh2VEpJTksxRE83UXdxemNWMGpqaTJvTXJxSHFNQ0ZseFRFeTFGckV4V0xr?oc=5",
+    "summary": "Extending AI impact at HLTH 2025: Dragon Copilot scales across care teams, partners, and geographies Microsoft",
     "status": "unverified"
   },
   {
@@ -316,6 +327,17 @@
     "source": "Montgomery Advertiser",
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdjVfV1lsX2wxaGtxdUZyT0pYVjJnVk5VYWJxYzhqUTJXMkdfTjZqUWhndHd5MWV5Z2JKV2w4Q05xZTZDVkt3SFh6OWxOVFBGUTNzU2hsek11aHZhTnVlNkR0MkpNb2JPMDRTeVZFN2Rqak5qRWw3VFd5LWVJZllzNVhrYktPU2d0UmZjYncxd2xHVVVZeGNWQTF6TUVxQ3BDckNTUnowMkZmMFJwOHI4N05LLUF5Y3MzRE9GSktpLXAteWJ0UF85aExVa2RSeWxieU9xbnlKWEY2VHFVMEd1RTJWdnNwUHlJWHc?oc=5",
     "summary": "Onvida Health and Ambience Healthcare Launch Frontier Ambient AI Capabilities Inside Epic Montgomery Advertiser",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-08-20-a7b361",
+    "date": "2025-08-20",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic announces the launch of native AI charting tool",
+    "source": "Home | Digital Health",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNucHpKYnFPellVQnU1Ukx0TzZBcTl5bm5wY2FSV2lteFJ6b19TdGgyRFFLUHlRMmVWTHQzRjY5Q0YxcEVvX3k2X2NNbDZ0Rl9jdzdrVlNybng1SjIwRnJvQXE2bjJmZFBEU3dwcW1JS0V5bk5weGNZaE0tRVdLR0ZmdVpaYmExRTdvaVl1LXZJLW1rTmc?oc=5",
+    "summary": "Epic announces the launch of native AI charting tool Home | Digital Health",
     "status": "unverified"
   },
   {
@@ -525,28 +547,6 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0NqNE1FbXVuQnVSQ3dvckEwTDladVBGMjJyQjQwaUdtUXRFVVVpOHNfLV9YSjJXQ2RiZUhZNF92RGlvM3NZTVZZUkowaU5iWG5CREtBWGJWREZSblJ5SnIyVnR4WEJTOGRMQTFhN2tPQUxHb3liUHUzMGxnZGdGWEhCZjZZWFVyeklaRmxJSlNEZFhjRFNDelZlS2xwZFh4eHFzNXdFMFNaNVotX2c?oc=5",
     "summary": "General Catalyst teams up with AWS to co-develop, deploy AI-driven solutions Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-01-13-1atux1j",
-    "date": "2025-01-13",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "General Catalyst, Amazon Web Services form partnership",
-    "source": "Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
-    "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-01-10-1wzxpvl",
-    "date": "2025-01-10",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Duke Health and Abridge partner on AI for clinical documentation",
-    "source": "Healthcare Finance News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnNlaTN0UkxELWhtNGJkRHRmb1pPSTg5LWNnaFA0S3FRci14ZUhrcExyU3RBZDBMTV9tVEZLUVdDd1owY1NCcW9VV1Y1RHZkcWVXX1MxeklJcDh3clVWYlJxcEd4bEREdUg0MHVjVUNoXzZLbEEzZWtwUUFFbmhubXRyQWhYZ2VWZmk2ZU9KblB5Qm9seU5oVWVGZTgtZjR4a3c?oc=5",
-    "summary": "Duke Health and Abridge partner on AI for clinical documentation Healthcare Finance News",
     "status": "unverified"
   }
 ]
