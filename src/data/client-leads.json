@@ -132,17 +132,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-06-23-1yx9611",
-    "date": "2026-06-23",
-    "competitorId": "ambience",
-    "competitorName": "Ambience AutoScribe",
-    "title": "K Health and Hartford HealthCare Expand Partnership to Add Endocrinology Services",
-    "source": "HLTH",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcXRaUE9NWlZ6WjZ1eHpPWklKSTBQTnk1RzNqY2UwcWdhWkxZY3VQT2xZMS1LLWsteFFqX0Y1czZfM25HcU9pUUpvaEZoUlpBRkt6UHVJUDNUeWN2V19rc1lla2JTUWI0dHo0aDFtSXlpTjQyZmlraFpTbW1IVldxQ3Q3ZFZCcWpmOV9qeFlQUXpJNngyQ1U1TWtSb2ZuMU8tNW9pbzlhanJyOXZPSks1YVNB?oc=5",
-    "summary": "K Health and Hartford HealthCare Expand Partnership to Add Endocrinology Services HLTH",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-05-07-15nuvm4",
     "date": "2026-05-07",
     "competitorId": "augmedix-commure",
@@ -547,6 +536,17 @@
     "source": "Modern Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
     "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-10-1wzxpvl",
+    "date": "2025-01-10",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Duke Health and Abridge partner on AI for clinical documentation",
+    "source": "Healthcare Finance News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnNlaTN0UkxELWhtNGJkRHRmb1pPSTg5LWNnaFA0S3FRci14ZUhrcExyU3RBZDBMTV9tVEZLUVdDd1owY1NCcW9VV1Y1RHZkcWVXX1MxeklJcDh3clVWYlJxcEd4bEREdUg0MHVjVUNoXzZLbEEzZWtwUUFFbmhubXRyQWhYZ2VWZmk2ZU9KblB5Qm9seU5oVWVGZTgtZjR4a3c?oc=5",
+    "summary": "Duke Health and Abridge partner on AI for clinical documentation Healthcare Finance News",
     "status": "unverified"
   }
 ]
