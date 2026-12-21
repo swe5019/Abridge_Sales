@@ -1,16 +1,5 @@
 [
   {
-    "id": "lead-2026-12-16-1ifrns5",
-    "date": "2026-12-16",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "Instant Orthopedic Care Selects Athelas to Power Its Walk-In Orthopedic Urgent Care Practice",
-    "source": "GlobeNewswire",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOXB4cllSSlE3UTMtUmF4b29VYzc3ejBYblJ2a3hLOXNUcEdSWFRHZi1SYzhFcUdIa1JSck01Zm8yZE1sNEpBODE3a1hKTncwMXpyU0w3dVFjOFY5Ni1laC1MN20yajE5cGVubXpvbnA5VVRLSERZSV9udDdsZzc5ZTZvV19OYXJkZC1FZE1tU1U5aUJraWRXeUIxSmlDZmtjcVNGUS1xcFZaUUhlUlRHSVowZEVmaHphbnh5X1ZJd0t3VkJRNDE0NkVrcEpDLXJERWpSUzV1WFdTUmFVVXN4QnRkLU5xZElUY1FCOHE0Rlh3a0hCV2RF?oc=5",
-    "summary": "Instant Orthopedic Care Selects Athelas to Power Its Walk-In Orthopedic Urgent Care Practice GlobeNewswire",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-11-20-1cywj0v",
     "date": "2026-11-20",
     "competitorId": "augmedix-commure",
@@ -198,6 +187,17 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2026-02-05-1fwd7qp",
+    "date": "2026-02-05",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic’s AI Charting goes live",
+    "source": "Healthcare Dive",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95VV9sS3Ntb1lmaDlfMVcwc20tMmdtbEt1Vno1aVlBTVU0MDJuM3JQWUF4eHVkUXF3RWllODFHT0xBYk80ZGY1dFI0c3BwRGw1bi1CZmVQVDh1LWtjWVFKQ2ZtUVUwWTNxNmFMTEdNUDY1alQ3V2hTSmFmZw?oc=5",
+    "summary": "Epic’s AI Charting goes live Healthcare Dive",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2026-02-04-765021",
     "date": "2026-02-04",
     "competitorId": "epic-native",
@@ -297,14 +297,14 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-08-13-11dlcgs",
-    "date": "2025-08-13",
+    "id": "lead-2025-08-20-a7b361",
+    "date": "2025-08-20",
     "competitorId": "epic-native",
     "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Oracle Health debuts AI-powered EHR designed as a 'voice-first' solution embedded with agentic AI",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTkFPbU0zZW5uMkREZjdyYklYeFlLMklMczM2N0lkaHV1OENwVEVUdWU5SFd2emZMcWhOMVg3aV8xYjZXaE9iS0ZBU1A4T1pfRlVMN0VOWFJfbmhmU2VaQ3RrUEdHQW5aVVpOTUxQSlNnbVkyRE5JbmtGWmdjM1pPWVozMGp0bVhWSWF6ODhKNTVtb1ViSXZhbGtzbGxSeGVzUWhLVXVWUzZfVWVxN3dQMWN1UlBHTDZKUTBaRUE3cjZhZWdfNDJVOXB3?oc=5",
-    "summary": "Oracle Health debuts AI-powered EHR designed as a 'voice-first' solution embedded with agentic AI Fierce Healthcare",
+    "title": "Epic announces the launch of native AI charting tool",
+    "source": "Home | Digital Health",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNucHpKYnFPellVQnU1Ukx0TzZBcTl5bm5wY2FSV2lteFJ6b19TdGgyRFFLUHlRMmVWTHQzRjY5Q0YxcEVvX3k2X2NNbDZ0Rl9jdzdrVlNybng1SjIwRnJvQXE2bjJmZFBEU3dwcW1JS0V5bk5weGNZaE0tRVdLR0ZmdVpaYmExRTdvaVl1LXZJLW1rTmc?oc=5",
+    "summary": "Epic announces the launch of native AI charting tool Home | Digital Health",
     "status": "unverified"
   },
   {
@@ -473,6 +473,17 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2025-02-04-12j5wiz",
+    "date": "2025-02-04",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing",
+    "source": "MobiHealthNews",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTkdKRktlSzJoa0NyMFVPZ3FyOGhlY3JUV0pUM0JNdzFtWFE5V3h2NmE2Wm1mdV9oQlJNaGVvcTU0cWNoMGYtTGRzXzMyczBCT0k2TXhLdFJCYnBPN0FpWW1WMGx1M3p2SUx5eWFoT1UyOXBPdUFQXzlIcS1ESXhfNFprRmllUHpIOUI1dldOWFE2MDJJYlhlZ2djS3lYdlMzZ3dCeXI1aGJFUQ?oc=5",
+    "summary": "Athelas partners with Resilient Healthcare for outpatient care, hospital billing MobiHealthNews",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2025-01-29-15opbnw",
     "date": "2025-01-29",
     "competitorId": "epic-native",
@@ -481,17 +492,6 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObS1HbFE4SWw5S2hTVUx3eW1mWW5xVjV2TXNGQzJyYVQxMEtuWm9QRjd5bkdmM0dzUC02My1ROEdIcUZMeF95RzdYREh3dHdzX3JqUl9lajhra3gtVElCc3VOM1FSVEFCUzJnaklURzRWWkVla2UzZkRYckFpNjU3NjFFTGx5YVlYM0FfdlZwRGlzdm9aMGtrMVEyN1owbEVEbGFLYmt3NzFRMzhsNlgzYmtWUmNkek03MGQ0MC1fY2JpaUZJUGNWRGZhNnA?oc=5",
     "summary": "Abridge launches generative AI tool for emergency medicine with Emory, Johns Hopkins as early adopters Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-01-24-1x3xcrd",
-    "date": "2025-01-24",
-    "competitorId": "deepscribe",
-    "competitorName": "DeepScribe",
-    "title": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI",
-    "source": "MobiHealthNews",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlZlRFl0Q1BZNi1YX1VjMzEyNjVvRkZ1Wlp6UTB1T2FzQlNPRkItM3NzNk5zZThaUkp0RXBlNVFCTXAxMTl3Tk5FSVJXUTliWGlBOWRheXlGTlg4WktObFNNWmtKN3FWNHltbk1vNWRqNm54MGhqY0RzejRmOHJlZnN3Z2lHT2FNREExN25Xb1d2eFcyWG1uZkJXVURUN0V3?oc=5",
-    "summary": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI MobiHealthNews",
     "status": "unverified"
   },
   {
