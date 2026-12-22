@@ -112,17 +112,6 @@
     ]
   },
   {
-    "id": "n-2026-11-23-pomwbp",
-    "date": "2026-11-23",
-    "title": "How Memorial Hermann measured $37,500 in AI scribe value per ER doctor",
-    "source": "MarketScale",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUGFDRWFjdEVHeTRhTHlvWkdPUG1PTHVnVjZkVEFhSGRidWhNbzVxN3JkYUhMbG5wcVY0NUhFVVZlNVdxU0R0R0xiVDhTZno3NTNsbU9BLUVjaS1uNlpYTWZBQnpiUHpDQUhGVlVOQlpoejlvNmVxalFlNkEzYk5UVUxLRnFmQVBEOFdoV05pcG1fNl9xX1JDV1NOM2c3V0dycXdTUFExLXo0T25FN0JzOVk2MWhsMHNnNEE?oc=5",
-    "summary": "How Memorial Hermann measured $37,500 in AI scribe value per ER doctor MarketScale",
-    "tags": [
-      "ambient-ai"
-    ]
-  },
-  {
     "id": "n-2026-11-20-1bpg3ei",
     "date": "2026-11-20",
     "title": "Memorial Hermann reports productivity gains from AI documentation",
@@ -293,9 +282,9 @@
     "id": "n-2026-10-17-1e62ytf",
     "date": "2026-10-17",
     "title": "The rise of conversational AI in healthcare | Amazon Web Services",
-    "source": "Amazon Web Services (AWS)",
+    "source": "Amazon Web Services",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVy0yRU54N25GS01PLWZlb3lVY3QtYlJvODdrai1YbWlvNkZLU3BfdHliczVzcDRVeVZuU29ZZDZKYUNzN3VtNkpDZjVwRVpNRktvOEJ3aFJTRllQZWdYRWlRUXpIZ1hfLUNsTFBTQ1JDM3l6VWtFcUphV1luU01POVplWi15V2UyNjBEVXA5QQ?oc=5",
-    "summary": "The rise of conversational AI in healthcare | Amazon Web Services Amazon Web Services (AWS)",
+    "summary": "The rise of conversational AI in healthcare | Amazon Web Services Amazon Web Services",
     "tags": [
       "industry"
     ]
@@ -334,6 +323,17 @@
     "tags": [
       "competitor:suki",
       "funding"
+    ]
+  },
+  {
+    "id": "n-2026-10-12-e9sofg",
+    "date": "2026-10-12",
+    "title": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings",
+    "source": "Telehealth.org",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlVUMkFMcWNQSzM3eHJyUVpTREI0cVRqWDhCWWVSaklaSTV2eEdJaFhmTmM5bW1DV2k3Y1U2Q0xBa2VEVnNKSkU5LWd3ZkNGcFJrV3NpT1czeGloOWxDaWVWa3pMMXJON1FNWHZpekx5eGhFRW5JRVdwa2oySk9mai1QQVJHU211LXJUaGxRcXpqd1IyZElMbmpaNUNrYlZjblBDQzVKaEFHZ0ZMaDZFVV9R?oc=5",
+    "summary": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings Telehealth.org",
+    "tags": [
+      "ambient-ai"
     ]
   }
 ]
