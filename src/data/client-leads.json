@@ -253,6 +253,17 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2025-10-16-sg1560",
+    "date": "2025-10-16",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Extending AI impact at HLTH 2025: Dragon Copilot scales across care teams, partners, and geographies",
+    "source": "Microsoft",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNTnZiNGlsQzByNEdYd3h5YTVaOWlVdDV6N3plTEdmajk2UmJTNExZbjEwdk5mR3ZKU1F0bWI2bnhTa1pjUzJQd2FDUVM0d1ZSbWFGak5zWmxTbUlRdW4zSGhVdGhFZWp4ZE5SRzhiX0NjNHZJSDduQlVtQWRLMm9LS2xUNEFreHRRSUZTdDd1aFRwUkF1LXp0dWJRcURvZTljNDBNckw0SVBkTWhGY1VsQUNHb3FEM3o3cGRCVmFaaXBYLXVqbElUQmtManViLS1WbWlucnpqbnh2VEpJTksxRE83UXdxemNWMGpqaTJvTXJxSHFNQ0ZseFRFeTFGckV4V0xr?oc=5",
+    "summary": "Extending AI impact at HLTH 2025: Dragon Copilot scales across care teams, partners, and geographies Microsoft",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2025-10-13-1y0b7p6",
     "date": "2025-10-13",
     "competitorId": "epic-native",
@@ -536,17 +547,6 @@
     "source": "CNBC",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm42WHRpUFpDeFNRTUkzcW1GRDBTUm94VGdCdlR1bFZveXBHdUJtZ21rcXdUcGJ1bTg0RTJUTzBrWnFvSVdBMTZRbkY2X1BmdFpLMS16QkdJcjF1VmY4aDM3YkwxOVE2alNQUXI2d2x0Qi0td1ZESGw5UE55dFVKbEU3Wmlkck1nbFRxRk9oTkNSSVR4YldVNWFZcnktaEnSAaQBQVVfeXFMT2hlS2tJMzlyRTZ1aGgwdDMxMVlkX20zUVZoaV95d28tcndIM1B3eHFLZFlYdXUtQ182cFp1XzhUcUpFVG9JWTdzYWx2a08tOXZPZVRGckJreHZJUjh2U3JFbGhUQy04Rm5kZlo4SnI1bDZqNWNKb2dNck5FTDc0NlpGVkpkZHRpVXZMN3luWmU3b1NQbEh2aFJ0ZmF6UUZpY01xRVM?oc=5",
     "summary": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians CNBC",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2024-11-22-sn43az",
-    "date": "2024-11-22",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "Tenet to deploy Commure’s AI scribe at physician network",
-    "source": "Healthcare Dive",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTl9oZVA4QzFCbUFPcnh4dWxpY2syU0lQYlVoSHFrcUhtWmFzRWc4VHJ4QjZVOThqaGtCQmNPZVpfZ1dwQTNvdjIzWFNJN0RSbXJ1WDFWYVpwUzRSNld1MzFWd1Y3T3JrYTlSNWtfV0lsclRXb0NnNTN1YzExWWZ4OHN2Y2J6SzJhOHlFSVpCcEJibUFmcW5SUg?oc=5",
-    "summary": "Tenet to deploy Commure’s AI scribe at physician network Healthcare Dive",
     "status": "unverified"
   }
 ]
