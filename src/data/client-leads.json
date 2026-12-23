@@ -198,17 +198,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-02-05-1fwd7qp",
-    "date": "2026-02-05",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Epic’s AI Charting goes live",
-    "source": "Healthcare Dive",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95VV9sS3Ntb1lmaDlfMVcwc20tMmdtbEt1Vno1aVlBTVU0MDJuM3JQWUF4eHVkUXF3RWllODFHT0xBYk80ZGY1dFI0c3BwRGw1bi1CZmVQVDh1LWtjWVFKQ2ZtUVUwWTNxNmFMTEdNUDY1alQ3V2hTSmFmZw?oc=5",
-    "summary": "Epic’s AI Charting goes live Healthcare Dive",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-02-04-765021",
     "date": "2026-02-04",
     "competitorId": "epic-native",
@@ -308,6 +297,17 @@
     "status": "unverified"
   },
   {
+    "id": "lead-2025-08-20-a7b361",
+    "date": "2025-08-20",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic announces the launch of native AI charting tool",
+    "source": "Home | Digital Health",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbmNucHpKYnFPellVQnU1Ukx0TzZBcTl5bm5wY2FSV2lteFJ6b19TdGgyRFFLUHlRMmVWTHQzRjY5Q0YxcEVvX3k2X2NNbDZ0Rl9jdzdrVlNybng1SjIwRnJvQXE2bjJmZFBEU3dwcW1JS0V5bk5weGNZaE0tRVdLR0ZmdVpaYmExRTdvaVl1LXZJLW1rTmc?oc=5",
+    "summary": "Epic announces the launch of native AI charting tool Home | Digital Health",
+    "status": "unverified"
+  },
+  {
     "id": "lead-2025-07-10-1oegvmd",
     "date": "2025-07-10",
     "competitorId": "nabla",
@@ -382,17 +382,6 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQV3BacTZzQVl0OUp5eE16WUVDQUJIMm41eHRQc0E4TzFjWEdRSXdKcndJVVdGM0NfOWFDNkM5TVdZdnc4V3NaSno1Zm5NXzZSM1A1Qm80NVpPbXNDUldYWHljMjE4YTFoblB6ZV9FTnlEOVFIRkNGTEZTbml0WnFpMFk4cHdVZFM2Q3kyY0FkREM0WFh6MVRtVjZjUmVGYldwQkVFMHd5Uzk4MVpHVF9SaEpqcWNlZnkzcWl6VENmOHdidw?oc=5",
     "summary": "Abridge rolls out customized well visit note for pediatric primary care Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2025-05-20-m1aa00",
-    "date": "2025-05-20",
-    "competitorId": "ambience",
-    "competitorName": "Ambience AutoScribe",
-    "title": "Onvida Health and Ambience Healthcare Launch AI Pilot",
-    "source": "HIT Consultant",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1BNQU80cXdIbWdqZ2FSanFhRzVpZ2xGSkhNeHoyUVNxYUlZejd2d09CMi0xLUl5LVZxcl85RWFxYkdQdnZMeUMyUTB5TXl0cVZDVHJyZDhxNE5DeFV2T3Vsb1VyRDRiREIwN3BNWlU3bFFrVnEwUjJzVm9ERHlwbWpnNFBCQV94QWltOTVhd01tZVNaUnc?oc=5",
-    "summary": "Onvida Health and Ambience Healthcare Launch AI Pilot HIT Consultant",
     "status": "unverified"
   },
   {
@@ -514,6 +503,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObS1HbFE4SWw5S2hTVUx3eW1mWW5xVjV2TXNGQzJyYVQxMEtuWm9QRjd5bkdmM0dzUC02My1ROEdIcUZMeF95RzdYREh3dHdzX3JqUl9lajhra3gtVElCc3VOM1FSVEFCUzJnaklURzRWWkVla2UzZkRYckFpNjU3NjFFTGx5YVlYM0FfdlZwRGlzdm9aMGtrMVEyN1owbEVEbGFLYmt3NzFRMzhsNlgzYmtWUmNkek03MGQ0MC1fY2JpaUZJUGNWRGZhNnA?oc=5",
     "summary": "Abridge launches generative AI tool for emergency medicine with Emory, Johns Hopkins as early adopters Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-24-1x3xcrd",
+    "date": "2025-01-24",
+    "competitorId": "deepscribe",
+    "competitorName": "DeepScribe",
+    "title": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI",
+    "source": "MobiHealthNews",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlZlRFl0Q1BZNi1YX1VjMzEyNjVvRkZ1Wlp6UTB1T2FzQlNPRkItM3NzNk5zZThaUkp0RXBlNVFCTXAxMTl3Tk5FSVJXUTliWGlBOWRheXlGTlg4WktObFNNWmtKN3FWNHltbk1vNWRqNm54MGhqY0RzejRmOHJlZnN3Z2lHT2FNREExN25Xb1d2eFcyWG1uZkJXVURUN0V3?oc=5",
+    "summary": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI MobiHealthNews",
     "status": "unverified"
   },
   {
