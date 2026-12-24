@@ -143,17 +143,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-03-09-1r8t72s",
-    "date": "2026-03-09",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "WVU Health System Selects hellocare.ai for Enterprise Deployment of AI-Assisted Intelligent Hospital Rooms Across 25 Hospitals",
-    "source": "Becker's Hospital Review",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOSHVjT01aRjA1d095bC15MVUzUXBwOHVEQ3RjcGthT2dxZEZwalRDWEFhWC10M1BrMVlnaEFuN0p4ZER5QjNUOGxTN0VYOE5ReHc3dWJIMG0tdExaUXc1SkdwbGRQVnVEZzVDRHI0WXBRcTVwZ0RaT0p5U3JhbkFfejU1OFE0enNGZ0Y5bTlvM2VOWWh6TUo3T0dadXpVZUFfMXE0MzloZlJuRU9PYkh2cUZEQWtlRGlvMUVjX3lkSlpLN2F4cFBqTS03N3czSG1LOUxqazVjMVE3VGxwX0w5WV9vWWVKaEM2cEJ6YVFhWGFZZm1vR3NVQTh0aDRTZnpQd1o3ag?oc=5",
-    "summary": "WVU Health System Selects hellocare.ai for Enterprise Deployment of AI-Assisted Intelligent Hospital Rooms Across 25 Hospitals Becker's Hospital Review",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-02-12-1uz87pp",
     "date": "2026-02-12",
     "competitorId": "ambience",
@@ -206,6 +195,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2VBVVFySnhJX2FUUHBET0swTEtZaGtBaGxHUlh5TGY3WmtLcEZPc1plS3ZTZGgtWG1hZUV3eGhhN01UOTcxZ3RrSmFqbVJQemN1RmhaMUxCajFnQ2ZHS2UtVkdsTktud2tndC1uVXNYWDgtTmhPcENRWUlqZTNXdmpxSVpVaU5ValFkQkpGM2JpaEpzLUw0UFU4NzBmeFlPdUdvZ2pjZjA5c3BCV2JTYkZBUW5Ndm9ka204OEg2YnFpQQ?oc=5",
     "summary": "Epic's AI scribe goes live as EHR giant touts strong adoption of built-in AI features Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2026-02-05-1fwd7qp",
+    "date": "2026-02-05",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Epic’s AI Charting goes live",
+    "source": "Healthcare Dive",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95VV9sS3Ntb1lmaDlfMVcwc20tMmdtbEt1Vno1aVlBTVU0MDJuM3JQWUF4eHVkUXF3RWllODFHT0xBYk80ZGY1dFI0c3BwRGw1bi1CZmVQVDh1LWtjWVFKQ2ZtUVUwWTNxNmFMTEdNUDY1alQ3V2hTSmFmZw?oc=5",
+    "summary": "Epic’s AI Charting goes live Healthcare Dive",
     "status": "unverified"
   },
   {
