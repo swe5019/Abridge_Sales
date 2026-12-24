@@ -11,28 +11,6 @@
     ]
   },
   {
-    "id": "n-2026-12-18-1t7rn37",
-    "date": "2026-12-18",
-    "title": "AI Tracker: Ellipsis Health lands $70M",
-    "source": "Modern Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb0Zsbm5XcmxTU0JuTzczTC1fUF9FVzB3LTJ3X2hLYVRJUFl3ZXB6TEZoMldEOXlkTXBTOVp2amNpLXFVeWlBUUd4X2dZNzlvUnB2LUoybW9LRThOY2pjN18tbnB3S2NieGMwSm9fVVBuZHprWUFrTU50Wk91ZVREV3NDZ1hvQ3RxcW9zeEMxMGs?oc=5",
-    "summary": "AI Tracker: Ellipsis Health lands $70M Modern Healthcare",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
-    "id": "n-2026-12-17-br65xg",
-    "date": "2026-12-17",
-    "title": "Cleveland Clinic's 'Zero Keystrokes' Vision: AI revolutionises healthcare documentation",
-    "source": "Gulf News",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2syemFYZVlyTEE5ZEx6UGZJWEJGaHNMYkZQNTUtVWloY2ZvZmdPclBUd1paNVdIbDJMc0IwVVJoVEdmaTU0WkJ6TlM4eWFtbzdhakF5SXFLN2g5MVdWNjZDd29OclRNN2RxZUJUX2tDb1ZoMDlBeUN2UDZCT0JPWmRseHBrUVNXandQSXVLVHNfRHRBM2x4TVZrX3JNNHA2bHVkTTlwQ2N5QlNEOHNZWUFqaEs3LTlGWjcwYUpBbEk3R2PSAdMBQVVfeXFMTW4wcGtjcW9wX0NVU3haWWtfeU5iS2ZYUGlwalh4eXo5SjRnWGpQeGRVakpXd1NuVGs1NVpBSEF1YlZrZEs4SDE4dlVTU095NS1Bb0t5N19sWU5uZHNIa2xrdEZGeE9XdmZkVFRmZkprMGM1T1dGQ1VuV1pmZTdyMjJPTkYtRmZfdXN3YURhSmJmZGVYZ3F1Mm1uSXE5bzc2UTh0c3VlQlk5SFp5REpMNmpoNmhQWmRacEQzdmpqWGVEYnh3LVAwNEFCY0dLZ3d1bW8wQQ?oc=5",
-    "summary": "Cleveland Clinic's 'Zero Keystrokes' Vision: AI revolutionises healthcare documentation Gulf News",
-    "tags": [
-      "industry"
-    ]
-  },
-  {
     "id": "n-2026-12-15-zrmpql",
     "date": "2026-12-15",
     "title": "Abridge brings traditional dictation, clinical AI together in new desktop tool",
@@ -52,6 +30,17 @@
     "summary": "What do patients want from ambient AI scribes in healthcare? More than you might think, careful research shows Health Exec",
     "tags": [
       "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-12-07-15gphay",
+    "date": "2026-12-07",
+    "title": "Generative AI for Clinical Documentation Market Size [2034]",
+    "source": "Fortune Business Insights",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUVoUnBEWEtBZkl6ZHNkamtaWUhBQ2ZhdnNGXzVfUmtZTTdUVW9VdXFocUtYREVIaTFoTWs1RWxfeUkxMGJGLUdTalNGN0JWaGhXMDVmR0ZnSXRGRDNpRzVGdVZMVmhyN29fWTJJVTlTNTJHMUdwSS1GQVNIc0RtbHdiU0YyZGxremtlLUw2MmpraVBmTTJwM3BR?oc=5",
+    "summary": "Generative AI for Clinical Documentation Market Size [2034] Fortune Business Insights",
+    "tags": [
+      "industry"
     ]
   },
   {
@@ -75,17 +64,6 @@
     "summary": "How ambient AI is transforming documentation in MDT meetings Health Tech World",
     "tags": [
       "ambient-ai"
-    ]
-  },
-  {
-    "id": "n-2026-11-30-15gphay",
-    "date": "2026-11-30",
-    "title": "Generative AI for Clinical Documentation Market Size [2034]",
-    "source": "Fortune Business Insights",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUVoUnBEWEtBZkl6ZHNkamtaWUhBQ2ZhdnNGXzVfUmtZTTdUVW9VdXFocUtYREVIaTFoTWs1RWxfeUkxMGJGLUdTalNGN0JWaGhXMDVmR0ZnSXRGRDNpRzVGdVZMVmhyN29fWTJJVTlTNTJHMUdwSS1GQVNIc0RtbHdiU0YyZGxremtlLUw2MmpraVBmTTJwM3BR?oc=5",
-    "summary": "Generative AI for Clinical Documentation Market Size [2034] Fortune Business Insights",
-    "tags": [
-      "industry"
     ]
   },
   {
@@ -329,6 +307,30 @@
     "source": "Healthcare IT News",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2c4bm0wcFg4eVNxTUhIYXZocG95a1N6M09OeVZxdGxQbG9FbjRnRWtHYWxVMVpuakhYZDJHQmRsUDc1blowUi0tcDdQdi1zeVJIMk44bkdhTGRTa01PY3J5M1QyNXN3cXFTZ3dnRG1VS3d6UWhkZ1RJd3ZCc0VsSlJsaTd0eHZCbUt1WU11THBEN3FJQ3NqcDNRQzBKUERqc1Y2X3JCank?oc=5",
     "summary": "Medical data crunch poses challenges to ambient AI and clinical agents Healthcare IT News",
+    "tags": [
+      "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-10-15-3cf625",
+    "date": "2026-10-15",
+    "title": "Suki raises $90M to take its AI scribe beyond note-taking",
+    "source": "MarketScale",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzFybEhkd05aNDA0aU9mX0s4bjNadjZxQjBYNmxIUHNVaXBQc1FmTkhTcmhIZHhIYmRTY3dRdkVaaW1jeC1GZXJpTVZnbUQ4ZGZ3VmF0ZDdCV1ltZFVuNnc4YnpJODRuNGRMRmNwd2ltNDd6OTZrWWxOSjFKdGFSTmViYU5aZjY2LWpsaHowQ2pic1ZUSDEwNVVNRE1NZDU0TmxHemJqQXBMZw?oc=5",
+    "summary": "Suki raises $90M to take its AI scribe beyond note-taking MarketScale",
+    "tags": [
+      "competitor:suki",
+      "ambient-ai",
+      "funding"
+    ]
+  },
+  {
+    "id": "n-2026-10-12-e9sofg",
+    "date": "2026-10-12",
+    "title": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings",
+    "source": "Telehealth.org",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMlVUMkFMcWNQSzM3eHJyUVpTREI0cVRqWDhCWWVSaklaSTV2eEdJaFhmTmM5bW1DV2k3Y1U2Q0xBa2VEVnNKSkU5LWd3ZkNGcFJrV3NpT1czeGloOWxDaWVWa3pMMXJON1FNWHZpekx5eGhFRW5JRVdwa2oySk9mai1QQVJHU211LXJUaGxRcXpqd1IyZElMbmpaNUNrYlZjblBDQzVKaEFHZ0ZMaDZFVV9R?oc=5",
+    "summary": "Washington Trial Court Rules Patients May Be Denied Access To Ambient AI Recordings Telehealth.org",
     "tags": [
       "ambient-ai"
     ]
