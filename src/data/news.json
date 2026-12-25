@@ -222,18 +222,6 @@
     ]
   },
   {
-    "id": "n-2026-11-03-1g725kz",
-    "date": "2026-11-03",
-    "title": "New KLAS Research Report Shows Clinical and Financial Impact of Ambience Healthcare at Memorial Hermann",
-    "source": "Business Wire",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMU9GTWhTUEVYbzVyd0NwUGVJRkptY1Y1Nm1hdFNXYkNueWk1TWxXSndCSXk2cWY4aTdLblZOaWFwWjJ4VEFSaHN2NVI4WmhEeC0ybm1MTWt1NTZHN0s1ZHpUaWltVlNGdklRM1dtTnF1LXh0ZlY0RzhKREZHRHFQTzFXVnhnVUVLM011ZnJHay16Y3RUTzRLcTY2RHlQWUhLWVZVN2lKSmZyend0R2ZOUDJEX2Myenczd1ZEdGVrbVBnX25UV2JCaGt3bFRiS3JQNXlPRzVQb1RGMTNhRGZLN3A0TUp0d1dWN0hUVDd0MER4QQ?oc=5",
-    "summary": "New KLAS Research Report Shows Clinical and Financial Impact of Ambience Healthcare at Memorial Hermann Business Wire",
-    "tags": [
-      "competitor:ambience",
-      "klas"
-    ]
-  },
-  {
     "id": "n-2026-10-30-4nhp13",
     "date": "2026-10-30",
     "title": "DSIR 2026 Deeper Dive: Ambient AI in the Exam Room",
@@ -331,6 +319,19 @@
     "summary": "Medical data crunch poses challenges to ambient AI and clinical agents Healthcare IT News",
     "tags": [
       "ambient-ai"
+    ]
+  },
+  {
+    "id": "n-2026-10-15-3cf625",
+    "date": "2026-10-15",
+    "title": "Suki raises $90M to take its AI scribe beyond note-taking",
+    "source": "MarketScale",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQXzFybEhkd05aNDA0aU9mX0s4bjNadjZxQjBYNmxIUHNVaXBQc1FmTkhTcmhIZHhIYmRTY3dRdkVaaW1jeC1GZXJpTVZnbUQ4ZGZ3VmF0ZDdCV1ltZFVuNnc4YnpJODRuNGRMRmNwd2ltNDd6OTZrWWxOSjFKdGFSTmViYU5aZjY2LWpsaHowQ2pic1ZUSDEwNVVNRE1NZDU0TmxHemJqQXBMZw?oc=5",
+    "summary": "Suki raises $90M to take its AI scribe beyond note-taking MarketScale",
+    "tags": [
+      "competitor:suki",
+      "ambient-ai",
+      "funding"
     ]
   }
 ]
