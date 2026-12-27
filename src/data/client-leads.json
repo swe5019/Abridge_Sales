@@ -231,17 +231,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-10-19-11eiyp0",
-    "date": "2025-10-19",
-    "competitorId": "nuance-dax",
-    "competitorName": "DAX Copilot",
-    "title": "Microsoft debuts Dragon Copilot AI clinical assistant for nurses, expands access to 3rd-party apps, agents",
-    "source": "Fierce Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ0Uzb0c4UzFLU2xjOUlVT1F0cDZKRXo5Um5wVDRaZlZxSm1OY09FWmJ6RjFKZUVWSFNuZVgwMGx5ckNWUEtrbjZYZVRySHVRVzQwTmxRMUZMM1JFNEZQTU9qMUx5RlA1NjBRV3AybUdiM3V5cFk3UFpYRDh4S2hwRGxaa0VwUG9VVGtyWEJLQkpDZVNmQWFYOC1wWWdEUzM0TVcyRUtscWFRMVAyMFJ6aE03YWsxaV9pVnF4cU9xVGRjbGhPQXBIak8wNGQ?oc=5",
-    "summary": "Microsoft debuts Dragon Copilot AI clinical assistant for nurses, expands access to 3rd-party apps, agents Fierce Healthcare",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-10-15-36l4nw",
     "date": "2025-10-15",
     "competitorId": "epic-native",
@@ -283,6 +272,17 @@
     "source": "MobiHealthNews",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSy0wN2pYOUZ0UFVVclkycDRBVVRPUUtmNmwyNGR3VFlfZnpLVHZUWk92d1ptbEp1RF9sMXBvWGpfUzU2M1VqTU00YlhTLXdEWkpzNGhEaXVFSGowMlJzRm45cVFNYTRxU1pyWEFTeS1LRU40MkkxV2Y3eFZQTnJuZWVxRVp2NXhXdzFVclZUOEFSUG5oaS03NVZfUW0?oc=5",
     "summary": "WellSpan Health expands relationship with General Catalyst's HATCo MobiHealthNews",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-09-03-172bkcc",
+    "date": "2025-09-03",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Onvida Health and Ambience Healthcare Launch Frontier Ambient AI Capabilities Inside Epic",
+    "source": "Montgomery Advertiser",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNdjVfV1lsX2wxaGtxdUZyT0pYVjJnVk5VYWJxYzhqUTJXMkdfTjZqUWhndHd5MWV5Z2JKV2w4Q05xZTZDVkt3SFh6OWxOVFBGUTNzU2hsek11aHZhTnVlNkR0MkpNb2JPMDRTeVZFN2Rqak5qRWw3VFd5LWVJZllzNVhrYktPU2d0UmZjYncxd2xHVVVZeGNWQTF6TUVxQ3BDckNTUnowMkZmMFJwOHI4N05LLUF5Y3MzRE9GSktpLXAteWJ0UF85aExVa2RSeWxieU9xbnlKWEY2VHFVMEd1RTJWdnNwUHlJWHc?oc=5",
+    "summary": "Onvida Health and Ambience Healthcare Launch Frontier Ambient AI Capabilities Inside Epic Montgomery Advertiser",
     "status": "unverified"
   },
   {
@@ -429,17 +429,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-03-13-pv7fr3",
-    "date": "2025-03-13",
-    "competitorId": "nabla",
-    "competitorName": "Nabla Copilot",
-    "title": "Women's Health Pioneer Tia Rolls Out Nabla's AI Assistant To Enhance the Patient-Provider Relationship",
-    "source": "PR Newswire",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa1pJYnFXLWtPTl8waU9QcXZuY01PckVaU0tfSDFUZjljcnRvV1dLaHdoZGFyNHdmbVU1dkFSeWFqQ0RKUFJKSzhqWDZNR0dsblNsakpVMHlMb0N2MlpkV2RKeFhJOElfejZ5eFVwcDlpVUx3eGJWYnIxMk1rajlVQjRpNE1ZZUtJb0hrbE1mRUV4NkR1aEpXalhvN3RMWnJNcW1yVzRPNWp1YUVsT3VXazBIajc2NGptU2NyOGhRM2xEMEZHUHhJUjhyMjRTQ3FkelpLZUp3X0R1a1dmRXo2R2trWDA3MFNQX3cweQ?oc=5",
-    "summary": "Women's Health Pioneer Tia Rolls Out Nabla's AI Assistant To Enhance the Patient-Provider Relationship PR Newswire",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-03-03-1w9flua",
     "date": "2025-03-03",
     "competitorId": "suki",
@@ -547,6 +536,17 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0NqNE1FbXVuQnVSQ3dvckEwTDladVBGMjJyQjQwaUdtUXRFVVVpOHNfLV9YSjJXQ2RiZUhZNF92RGlvM3NZTVZZUkowaU5iWG5CREtBWGJWREZSblJ5SnIyVnR4WEJTOGRMQTFhN2tPQUxHb3liUHUzMGxnZGdGWEhCZjZZWFVyeklaRmxJSlNEZFhjRFNDelZlS2xwZFh4eHFzNXdFMFNaNVotX2c?oc=5",
     "summary": "General Catalyst teams up with AWS to co-develop, deploy AI-driven solutions Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-13-1atux1j",
+    "date": "2025-01-13",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "General Catalyst, Amazon Web Services form partnership",
+    "source": "Modern Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
+    "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
     "status": "unverified"
   }
 ]
