@@ -1,16 +1,5 @@
 [
   {
-    "id": "lead-2026-11-20-1cywj0v",
-    "date": "2026-11-20",
-    "competitorId": "augmedix-commure",
-    "competitorName": "Augmedix (Commure)",
-    "title": "Commure Acquires Elaborate | Thurston Group Partners with Pixel Health",
-    "source": "Healthcare IT Today",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzlkOXRsUXZYRUhwbWVFZklsUEpSX19OMzlFX2tjMTdael8wRFlRU2VyVFFTV2N4dVZLM1BOM0xtdl9kZURoVTg2NHJQWFdzQk91ZDFUenFwblhXM2N2enRtY2pTRHhEamJlcUJNRlh5U3Y4eXI1TTJFOTNOT0pzSEZZMlVMSldzbWtkVUx4M3dFeHhGdFFaLWlHR3NXZkxMUXZCMmwxYkVla3prMFRpcDd4QW4?oc=5",
-    "summary": "Commure Acquires Elaborate | Thurston Group Partners with Pixel Health Healthcare IT Today",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-11-17-9m9327",
     "date": "2026-11-17",
     "competitorId": "ambience",
@@ -85,17 +74,6 @@
     "source": "Business Wire",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVXo2aTFCYloxNy0yMkFZdG8ycm1XSEtYT2V1MEVYWjExTndsVXgzNGcyb2o1emRUQ3BwU3FGSlBJLUlQdmhBMzU1bE1uWEV3RlRXdEFEa3pXeWdVOGRMcm9NNmt0RU8xdEp2OGRncGpyZENDQ2xzeWtHd3B3MVRiQTR1NFBhY25fZ1YxRExiQTRfc0t3bDJIMlR2dVVnM0xDbmdWd1BiQUx4bE5wVU5zSTBqUHYzNWVNU3lGUGJacV9qeHZYcndpN093?oc=5",
     "summary": "Ambience Healthcare Sets a New Standard for AI Partnerships in Healthcare Business Wire",
-    "status": "unverified"
-  },
-  {
-    "id": "lead-2026-08-19-12lzat6",
-    "date": "2026-08-19",
-    "competitorId": "ambience",
-    "competitorName": "Ambience AutoScribe",
-    "title": "Ambience Healthcare Launches The Ambience Standard, Linking AI Platform Fees Directly to Measurable Clinical and Financial Outcomes",
-    "source": "HIT Consultant",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbC1RQTVyVE1jYkRwcnFxRHdzWGhUWVRxV0gzNHNKR2pabmRqanhFQ1RYWTBSOVpDVllBRFczOEVjZUdubnVTbGtRRTV0NlBWbnBRMXM4VWNhLTlsV2lsRmdReHpBYTFtRzJUai1WWm5qczFmRl9TT19LWEJKUGZYZnFWZldhWGkyaGxDQTFGbW1ueWlka18xSng0OG02ZTNGY1dUVFBScm1wWEE?oc=5",
-    "summary": "Ambience Healthcare Launches The Ambience Standard, Linking AI Platform Fees Directly to Measurable Clinical and Financial Outcomes HIT Consultant",
     "status": "unverified"
   },
   {
@@ -547,6 +525,28 @@
     "source": "Modern Healthcare",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
     "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-10-1wzxpvl",
+    "date": "2025-01-10",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Duke Health and Abridge partner on AI for clinical documentation",
+    "source": "Healthcare Finance News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnNlaTN0UkxELWhtNGJkRHRmb1pPSTg5LWNnaFA0S3FRci14ZUhrcExyU3RBZDBMTV9tVEZLUVdDd1owY1NCcW9VV1Y1RHZkcWVXX1MxeklJcDh3clVWYlJxcEd4bEREdUg0MHVjVUNoXzZLbEEzZWtwUUFFbmhubXRyQWhYZ2VWZmk2ZU9KblB5Qm9seU5oVWVGZTgtZjR4a3c?oc=5",
+    "summary": "Duke Health and Abridge partner on AI for clinical documentation Healthcare Finance News",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2024-12-18-plvz2e",
+    "date": "2024-12-18",
+    "competitorId": "suki",
+    "competitorName": "Suki Assistant",
+    "title": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm42WHRpUFpDeFNRTUkzcW1GRDBTUm94VGdCdlR1bFZveXBHdUJtZ21rcXdUcGJ1bTg0RTJUTzBrWnFvSVdBMTZRbkY2X1BmdFpLMS16QkdJcjF1VmY4aDM3YkwxOVE2alNQUXI2d2x0Qi0td1ZESGw5UE55dFVKbEU3Wmlkck1nbFRxRk9oTkNSSVR4YldVNWFZcnktaEnSAaQBQVVfeXFMT2hlS2tJMzlyRTZ1aGgwdDMxMVlkX20zUVZoaV95d28tcndIM1B3eHFLZFlYdXUtQ182cFp1XzhUcUpFVG9JWTdzYWx2a08tOXZPZVRGckJreHZJUjh2U3JFbGhUQy04Rm5kZlo4SnI1bDZqNWNKb2dNck5FTDc0NlpGVkpkZHRpVXZMN3luWmU3b1NQbEh2aFJ0ZmF6UUZpY01xRVM?oc=5",
+    "summary": "Health AI startup Suki expands partnership with Google Cloud to deliver more assistive tech for clinicians CNBC",
     "status": "unverified"
   }
 ]
