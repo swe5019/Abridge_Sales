@@ -132,17 +132,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2026-04-02-18lvole",
-    "date": "2026-04-02",
-    "competitorId": "epic-native",
-    "competitorName": "Epic Native Ambient (Art / partners)",
-    "title": "Inspira Health President Warren Moore on AI and partnerships",
-    "source": "Chief Healthcare Executive",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObkJwTUxCV1Rkako1NU83OVgyYVdWNFM5OFdUUDUzZDZkLTFCWDVSelB0c3pmUkdmdURzemhqZEU0VkZmVi1tcWRmaWU5WVRSalJTQkFJX3N5aWt2Y1l6eXBuWVJXaUMwWlV0ZTVrM250VHoyb0MxWUVuMFVkRDZ5OWVCMzZxZDNGNlF2NEQ5bnNZS3RBdlFaX3cySU5vb0dDMWZtWm9XckpNdw?oc=5",
-    "summary": "Inspira Health President Warren Moore on AI and partnerships Chief Healthcare Executive",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2026-04-01-keozrm",
     "date": "2026-04-01",
     "competitorId": "ambience",
@@ -517,17 +506,6 @@
     "status": "unverified"
   },
   {
-    "id": "lead-2025-01-24-1x3xcrd",
-    "date": "2025-01-24",
-    "competitorId": "deepscribe",
-    "competitorName": "DeepScribe",
-    "title": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI",
-    "source": "MobiHealthNews",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWlZlRFl0Q1BZNi1YX1VjMzEyNjVvRkZ1Wlp6UTB1T2FzQlNPRkItM3NzNk5zZThaUkp0RXBlNVFCTXAxMTl3Tk5FSVJXUTliWGlBOWRheXlGTlg4WktObFNNWmtKN3FWNHltbk1vNWRqNm54MGhqY0RzejRmOHJlZnN3Z2lHT2FNREExN25Xb1d2eFcyWG1uZkJXVURUN0V3?oc=5",
-    "summary": "DeepScribe partners with Flatiron Health on oncology-focused ambient AI MobiHealthNews",
-    "status": "unverified"
-  },
-  {
     "id": "lead-2025-01-13-153mbhf",
     "date": "2025-01-13",
     "competitorId": "augmedix-commure",
@@ -547,6 +525,28 @@
     "source": "Fierce Healthcare",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR0NqNE1FbXVuQnVSQ3dvckEwTDladVBGMjJyQjQwaUdtUXRFVVVpOHNfLV9YSjJXQ2RiZUhZNF92RGlvM3NZTVZZUkowaU5iWG5CREtBWGJWREZSblJ5SnIyVnR4WEJTOGRMQTFhN2tPQUxHb3liUHUzMGxnZGdGWEhCZjZZWFVyeklaRmxJSlNEZFhjRFNDelZlS2xwZFh4eHFzNXdFMFNaNVotX2c?oc=5",
     "summary": "General Catalyst teams up with AWS to co-develop, deploy AI-driven solutions Fierce Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-13-1atux1j",
+    "date": "2025-01-13",
+    "competitorId": "augmedix-commure",
+    "competitorName": "Augmedix (Commure)",
+    "title": "General Catalyst, Amazon Web Services form partnership",
+    "source": "Modern Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYUJOZFN6RDBaWnVWbkprZEhXNHhMS1NiTm9mMmNsRm0xbHh2d0pkMHhpRFdtUUJUM3NWTGwtVlVfVjZzNTRSZWptbzlqR2ZyRjdEQ1FVV0ZvNnZFaEdxZDJlYkNuSFltSVlIa1NFSDU3YnJBeFg0dFB3ZE14V1U1RVp1R0lMQUhHZjBYWVhQS2RVSllxNkh5alQ2SGp1X1lHbEE?oc=5",
+    "summary": "General Catalyst, Amazon Web Services form partnership Modern Healthcare",
+    "status": "unverified"
+  },
+  {
+    "id": "lead-2025-01-10-1wzxpvl",
+    "date": "2025-01-10",
+    "competitorId": "epic-native",
+    "competitorName": "Epic Native Ambient (Art / partners)",
+    "title": "Duke Health and Abridge partner on AI for clinical documentation",
+    "source": "Healthcare Finance News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSnNlaTN0UkxELWhtNGJkRHRmb1pPSTg5LWNnaFA0S3FRci14ZUhrcExyU3RBZDBMTV9tVEZLUVdDd1owY1NCcW9VV1Y1RHZkcWVXX1MxeklJcDh3clVWYlJxcEd4bEREdUg0MHVjVUNoXzZLbEEzZWtwUUFFbmhubXRyQWhYZ2VWZmk2ZU9KblB5Qm9seU5oVWVGZTgtZjR4a3c?oc=5",
+    "summary": "Duke Health and Abridge partner on AI for clinical documentation Healthcare Finance News",
     "status": "unverified"
   }
 ]
